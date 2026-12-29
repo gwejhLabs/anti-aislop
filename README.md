@@ -23,8 +23,9 @@ The checker only flags. It does not rewrite your text and it does not hand out a
 - Voice profiles in `styles/`: technical, casual, release, web.
 - Ready prompts in `prompts/` for writing and revising.
 - An evaluation corpus in `eval/`; run `python3 eval/run.py`.
-- [AI skill library](skills/README.md): 36 skills, from logo and image generation
-  to creative writing, storytelling, copywriting, and README writing.
+- [AI skill library](skills/README.md): 37 skills, from logo and image generation
+  to creative writing, storytelling, copywriting, translation,
+  and README writing.
 - [Logo skill](docs/logo.md) with a [simple R example](examples/logo-r.svg).
 - [Sources studied](docs/sources.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 

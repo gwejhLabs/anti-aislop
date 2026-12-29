@@ -1,45 +1,51 @@
-# Indeks skill AI
+# AI skill library
 
-Perpustakaan skill anti-aislop.
-Tiap skill satu folder berisi SKILL.md: kapan dipakai, bahan, langkah, contoh, checklist.
-Isinya orisinal untuk gwejhLabs; sumber dicatat di THIRD_PARTY_NOTICES.md.
+37 skills for work where an AI draft tends to sound polished and say
+nothing. Each skill is one folder with a SKILL.md: when to use it, what to
+gather first, the steps, a worked example, and a checklist.
 
-- [Logo dan identitas visual](logo/SKILL.md)
-- [Generate gambar](image/SKILL.md)
-- [Generate video](video/SKILL.md)
-- [Generate suara](voice/SKILL.md)
-- [Generate musik](music/SKILL.md)
-- [Membangun web](web/SKILL.md)
-- [Desain UI](ui/SKILL.md)
-- [Generate kode](code/SKILL.md)
-- [Dokumentasi](docs/SKILL.md)
-- [Menulis prompt](prompt/SKILL.md)
-- [Evaluasi hasil AI](evaluation/SKILL.md)
-- [Agen AI](agent/SKILL.md)
-- [RAG dan pencarian dokumen](rag/SKILL.md)
-- [Data dan analisis](data/SKILL.md)
-- [Keamanan AI](security/SKILL.md)
+The text is original to gwejhLabs. Sources studied are recorded in
+[THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).
 
-## Skill kreatif
+## Generate and build
 
-- [Menulis kreatif](creative-writing/SKILL.md)
+- [Logo and visual identity](logo/SKILL.md)
+- [Image generation](image/SKILL.md)
+- [Video generation](video/SKILL.md)
+- [Voice generation](voice/SKILL.md)
+- [Music generation](music/SKILL.md)
+- [Building websites](web/SKILL.md)
+- [UI design](ui/SKILL.md)
+- [Code generation](code/SKILL.md)
+- [Documentation](docs/SKILL.md)
+- [Prompt writing](prompt/SKILL.md)
+- [Evaluating AI output](evaluation/SKILL.md)
+- [AI agents](agent/SKILL.md)
+- [RAG and document search](rag/SKILL.md)
+- [Data and analysis](data/SKILL.md)
+- [AI security](security/SKILL.md)
+
+## Creative work
+
+- [Creative writing](creative-writing/SKILL.md)
 - [Storytelling](storytelling/SKILL.md)
 - [Brainstorming](brainstorming/SKILL.md)
 - [Worldbuilding](worldbuilding/SKILL.md)
-- [Karakter](character/SKILL.md)
-- [Dialog](dialogue/SKILL.md)
+- [Character](character/SKILL.md)
+- [Dialogue](dialogue/SKILL.md)
 - [Copywriting](copywriting/SKILL.md)
 - [Branding](branding/SKILL.md)
 - [Humanizer](humanizer/SKILL.md)
-- [Gaya dan suara](style-voice/SKILL.md)
+- [Style and voice](style-voice/SKILL.md)
 - [Editing](editing/SKILL.md)
-- [Puisi](poetry/SKILL.md)
-- [Skenario](screenwriting/SKILL.md)
-- [Desain game](game-design/SKILL.md)
-- [Animasi](animation/SKILL.md)
-- [Fotografi dan visual](photography/SKILL.md)
-- [Konten sosial](social-content/SKILL.md)
-- [Presentasi](presentation/SKILL.md)
-- [Riset kreatif](research-creative/SKILL.md)
-- [Evaluasi ide](idea-evaluation/SKILL.md)
+- [Poetry](poetry/SKILL.md)
+- [Screenwriting](screenwriting/SKILL.md)
+- [Game design](game-design/SKILL.md)
+- [Animation](animation/SKILL.md)
+- [Photography and visuals](photography/SKILL.md)
+- [Social content](social-content/SKILL.md)
+- [Presentations](presentation/SKILL.md)
+- [Creative research](research-creative/SKILL.md)
+- [Idea evaluation](idea-evaluation/SKILL.md)
 - [README writing](readme/SKILL.md)
+- [Translation](translation/SKILL.md)

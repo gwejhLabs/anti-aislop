@@ -1,25 +1,1067 @@
 <!doctype html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>anti-aislop — periksa draf sebelum diterbitkan</title>
+<title>anti-aislop — check the draft before you publish it</title>
+<meta name="description"
+  content="A checker, 37 AI skills, and writing rules that flag generic
+  phrases and claims without evidence before you publish.">
+<link rel="icon"
+  href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'
+  viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7'
+  fill='%23211d18'/%3E%3Crect x='7' y='9' width='18' height='3'
+  fill='%23f7f3ea'/%3E%3Crect x='7' y='15' width='12' height='3'
+  fill='%23f7f3ea'/%3E%3Crect x='7' y='21' width='15' height='3'
+  fill='%23f7f3ea'/%3E%3Cpath d='M5 26 L27 6' stroke='%23d64545'
+  stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
-:root{--bg:#f7f5f0;--ink:#22201c;--muted:#6b665c;--accent:#6d4bd8}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
-main{max-width:760px;margin:0 auto;padding:64px 20px}
-h1{font-size:2.4rem;line-height:1.15;margin:0 0 16px}
-p.lead{color:var(--muted);font-size:1.15rem}
-a.button{display:inline-block;background:var(--accent);color:#fff;padding:12px 24px;border-radius:999px;text-decoration:none;font-weight:700}
-pre{background:#22201c;color:#f2efe8;padding:20px;border-radius:16px;overflow-x:auto}
+:root{
+  --bg:#f7f3ea; --surface:#fffdf8; --ink:#211d18; --muted:#655d50;
+  --line:#ddd3c0; --violet:#6d4bd8; --violet-dark:#5538b8;
+  --red:#c23b3b; --red-bg:#fbeeee; --green:#1f7a4d; --green-bg:#e9f4ec;
+  --code-bg:#211d18; --code-ink:#f2ecdf;
+  --radius:18px; --shadow:0 10px 30px rgba(33,29,24,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.65; font-size:17px;
+}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;
+  line-height:1.15; margin:0 0 .5em; font-weight:700}
+h1{font-size:clamp(2.3rem,6vw,4rem); letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,4vw,2.4rem)}
+h3{font-size:1.2rem}
+p{margin:0 0 1em}
+a{color:var(--violet-dark)}
+:focus-visible{outline:3px solid var(--violet); outline-offset:2px;
+  border-radius:6px}
+.wrap{max-width:1120px; margin:0 auto; padding:0 20px}
+section{padding:72px 0 8px}
+.eyebrow{font-size:.82rem; font-weight:700; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--violet-dark); margin-bottom:10px}
+.lead{font-size:1.18rem; color:var(--muted); max-width:44rem}
+.muted{color:var(--muted)}
+/* header */
+header{position:sticky; top:0; z-index:40;
+  background:rgba(247,243,234,.92); backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line)}
+.header-in{display:flex; align-items:center; gap:14px;
+  min-height:64px; padding-top:8px; padding-bottom:8px}
+.icon-btn{display:inline-flex; align-items:center; justify-content:center;
+  width:48px; height:48px; border:1px solid var(--line);
+  border-radius:14px; background:var(--surface); cursor:pointer;
+  color:var(--ink); flex:none}
+.icon-btn:hover{border-color:var(--violet)}
+.brand{display:flex; align-items:center; gap:12px; text-decoration:none;
+  color:var(--ink); font-weight:800; font-size:1.12rem}
+.brand small{display:block; font-weight:500; color:var(--muted);
+  font-size:.8rem; line-height:1.2}
+.header-actions{margin-left:auto; display:flex; gap:10px;
+  align-items:center}
+.btn{display:inline-flex; align-items:center; justify-content:center;
+  gap:8px; min-height:48px; padding:10px 22px; border-radius:999px;
+  border:1px solid var(--ink); background:var(--ink); color:#fff;
+  font-weight:700; text-decoration:none; cursor:pointer; font-size:1rem}
+.btn:hover{background:var(--violet-dark); border-color:var(--violet-dark)}
+.btn.ghost{background:transparent; color:var(--ink);
+  border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--violet); color:var(--violet-dark);
+  background:var(--surface)}
+.btn.small{min-height:44px; padding:8px 16px; font-size:.95rem}
+/* drawer */
+.scrim{position:fixed; inset:0; background:rgba(33,29,24,.45);
+  opacity:0; pointer-events:none; transition:opacity .25s; z-index:50}
+.scrim.open{opacity:1; pointer-events:auto}
+.drawer{position:fixed; top:0; left:0; bottom:0; z-index:60;
+  width:min(330px,88vw); background:var(--surface);
+  border-right:1px solid var(--line); padding:20px;
+  transform:translateX(-105%); transition:transform .28s ease;
+  overflow-y:auto; box-shadow:var(--shadow)}
+.drawer.open{transform:none}
+.drawer-head{display:flex; align-items:center;
+  justify-content:space-between; margin-bottom:8px}
+.drawer nav a{display:flex; justify-content:space-between;
+  align-items:center; min-height:48px; padding:8px 12px;
+  border-radius:12px; color:var(--ink); text-decoration:none;
+  font-weight:600}
+.drawer nav a:hover{background:var(--bg); color:var(--violet-dark)}
+.drawer nav a span{color:var(--muted); font-size:.85rem; font-weight:500}
+.drawer .group{margin:18px 12px 4px; font-size:.78rem; font-weight:700;
+  letter-spacing:.12em; text-transform:uppercase; color:var(--muted)}
+/* hero */
+.hero{padding:64px 0 24px}
+.hero-grid{display:grid; gap:36px; grid-template-columns:1fr}
+@media(min-width:960px){
+  .hero-grid{grid-template-columns:1.05fr .95fr; align-items:start}
+}
+.hero h1 .strike{position:relative; white-space:nowrap}
+.hero h1 .strike::after{content:""; position:absolute; left:-2%;
+  right:-2%; top:54%; height:.09em; background:var(--red);
+  border-radius:99px; transform:rotate(-2deg)}
+.hero-actions{display:flex; flex-wrap:wrap; gap:12px; margin:26px 0 18px}
+.stats{display:flex; flex-wrap:wrap; gap:10px 28px; margin-top:8px}
+.stats div{min-width:90px}
+.stats b{display:block; font-size:1.5rem; font-family:Georgia,serif}
+.stats span{color:var(--muted); font-size:.9rem}
+/* checker demo */
+.demo{background:var(--surface); border:1px solid var(--line);
+  border-radius:var(--radius); box-shadow:var(--shadow); padding:22px}
+.demo h2{font-size:1.35rem}
+.demo label{font-weight:700; display:block; margin-bottom:8px}
+.demo textarea{width:100%; min-height:150px; resize:vertical;
+  border:1px solid var(--line); border-radius:14px; padding:14px;
+  font:inherit; background:#fff; color:var(--ink)}
+.demo textarea:focus{outline:3px solid var(--violet);
+  outline-offset:1px}
+.demo-row{display:flex; flex-wrap:wrap; gap:10px; margin:14px 0}
+.findings{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.findings li{border-radius:12px; padding:10px 14px; font-size:.95rem;
+  background:var(--red-bg); border:1px solid #f0cfcf}
+.findings li.clean{background:var(--green-bg); border-color:#c4e2cf}
+.findings b{text-transform:capitalize}
+.demo-note{font-size:.9rem; color:var(--muted); margin-top:12px}
+/* cards and grids */
+.grid{display:grid; gap:18px; grid-template-columns:1fr}
+@media(min-width:720px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){
+  .grid.three{grid-template-columns:repeat(3,1fr)}
+  .bento{grid-template-columns:repeat(3,1fr)}
+  .bento .wide{grid-column:span 2}
+}
+.card{background:var(--surface); border:1px solid var(--line);
+  border-radius:var(--radius); padding:24px}
+.card p:last-child{margin-bottom:0}
+.card .tag{display:inline-block; font-size:.78rem; font-weight:700;
+  letter-spacing:.1em; text-transform:uppercase;
+  color:var(--violet-dark); margin-bottom:10px}
+pre{background:var(--code-bg); color:var(--code-ink);
+  border-radius:14px; padding:18px; overflow-x:auto;
+  font-size:.94rem; line-height:1.55; margin:0}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+p code,li code,td code{background:#efe8d8; padding:1px 6px;
+  border-radius:6px; font-size:.92em}
+.code-head{display:flex; align-items:center;
+  justify-content:space-between; gap:12px; margin-bottom:10px}
+.code-head span{font-weight:700; font-size:.92rem}
+/* before after */
+.ba{display:grid; gap:18px; grid-template-columns:1fr}
+@media(min-width:860px){.ba{grid-template-columns:1fr 1fr}}
+.ba .card{padding:0; overflow:hidden}
+.ba .head{padding:12px 20px; font-weight:800; font-size:.9rem;
+  letter-spacing:.08em; text-transform:uppercase}
+.ba .before .head{background:var(--red-bg); color:var(--red)}
+.ba .after .head{background:var(--green-bg); color:var(--green)}
+.ba .body{padding:20px}
+.ba .body p{font-size:1.05rem}
+.ba .why{color:var(--muted); font-size:.94rem}
+/* skills */
+.skill-tools{display:flex; flex-wrap:wrap; gap:12px; align-items:center;
+  margin:22px 0 8px}
+.skill-tools input[type="search"]{flex:1 1 260px; min-height:48px;
+  border:1px solid var(--line); border-radius:999px; padding:10px 20px;
+  font:inherit; background:var(--surface); color:var(--ink)}
+.chip{min-height:44px; padding:8px 18px; border-radius:999px;
+  border:1px solid var(--line); background:var(--surface);
+  font:inherit; font-weight:600; cursor:pointer; color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink); color:#fff;
+  border-color:var(--ink)}
+.skill-count{color:var(--muted); margin:10px 0 18px}
+.skill-grid{display:grid; gap:14px; grid-template-columns:1fr}
+@media(min-width:720px){
+  .skill-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){
+  .skill-grid{grid-template-columns:repeat(3,1fr)}}
+.skill{display:block; background:var(--surface);
+  border:1px solid var(--line); border-radius:16px; padding:18px;
+  text-decoration:none; color:var(--ink)}
+.skill:hover{border-color:var(--violet)}
+.skill b{display:block; margin-bottom:4px}
+.skill span{color:var(--muted); font-size:.94rem}
+.skill .cat{display:block; font-size:.75rem; font-weight:700;
+  letter-spacing:.1em; text-transform:uppercase;
+  color:var(--violet-dark); margin-bottom:8px}
+.empty{border:1px dashed var(--line); border-radius:16px;
+  padding:28px; text-align:center; color:var(--muted)}
+/* table */
+table{width:100%; border-collapse:collapse; background:var(--surface);
+  border:1px solid var(--line); border-radius:var(--radius);
+  overflow:hidden}
+th,td{text-align:left; padding:14px 18px; vertical-align:top;
+  border-bottom:1px solid var(--line)}
+th{background:#efe8d8}
+tr:last-child td{border-bottom:0}
+.table-scroll{overflow-x:auto; border-radius:var(--radius)}
+/* faq */
+details{background:var(--surface); border:1px solid var(--line);
+  border-radius:16px; padding:18px 22px; margin-bottom:12px}
+summary{cursor:pointer; font-weight:700; min-height:32px}
+details p{margin-top:10px; color:var(--muted)}
+/* footer */
+footer{margin-top:88px; border-top:1px solid var(--line);
+  background:var(--surface)}
+.footer-grid{display:grid; gap:28px; padding:48px 0 24px;
+  grid-template-columns:1fr}
+@media(min-width:820px){
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+footer h3{font-family:system-ui,sans-serif; font-size:.95rem;
+  letter-spacing:.06em; text-transform:uppercase}
+footer ul{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+footer a{color:var(--muted); text-decoration:none}
+footer a:hover{color:var(--violet-dark); text-decoration:underline}
+.footer-base{border-top:1px solid var(--line); padding:18px 0 28px;
+  color:var(--muted); font-size:.92rem; display:flex;
+  flex-wrap:wrap; gap:8px 24px; justify-content:space-between}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .drawer,.scrim{transition:none}
+}
 </style>
 </head>
 <body>
-<main>
-<h1>Tulisan bagus menyebut benda, angka, dan akibatnya.</h1>
-<p class="lead">anti-aislop menandai frasa generik dan klaim tanpa bukti di Markdown, halaman web, dan deskripsi. Ia hanya menandai; keputusan akhir tetap di penulis.</p>
-<p><a class="button" href="https://github.com/gwejhLabs/anti-aislop">Lihat repo di GitHub</a></p>
-<pre>python3 tools/check.py README.md</pre>
+<header>
+  <div class="wrap header-in">
+    <button class="icon-btn" id="menuBtn" type="button"
+      aria-label="Open menu" aria-expanded="false"
+      aria-controls="drawer">
+      <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+        <path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor"
+          stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <a class="brand" href="#top" aria-label="anti-aislop home">
+      <svg width="38" height="38" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="7" fill="#211d18"/>
+        <rect x="7" y="9" width="18" height="3" fill="#f7f3ea"/>
+        <rect x="7" y="15" width="12" height="3" fill="#f7f3ea"/>
+        <rect x="7" y="21" width="15" height="3" fill="#f7f3ea"/>
+        <path d="M5 26 L27 6" stroke="#d64545" stroke-width="3.4"
+          stroke-linecap="round"/>
+      </svg>
+      <span>anti-aislop
+        <small>check the draft before you publish</small></span>
+    </a>
+    <div class="header-actions">
+      <a class="btn ghost small" href="#skills">37 skills</a>
+      <a class="btn small"
+        href="https://github.com/gwejhLabs/anti-aislop">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Site menu"
+  aria-hidden="true">
+  <div class="drawer-head">
+    <strong>Menu</strong>
+    <button class="icon-btn" id="closeBtn" type="button"
+      aria-label="Close menu">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+        <path d="M4 4l12 12M16 4L4 16" stroke="currentColor"
+          stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+  <nav>
+    <a href="#top">Home <span>start here</span></a>
+    <a href="#try">Try the checker <span>live demo</span></a>
+    <a href="#features">What it does <span>6 rules</span></a>
+    <a href="#examples">Before and after <span>5 pairs</span></a>
+    <a href="#skills">Skill library <span>37 skills</span></a>
+    <p class="group">Use it</p>
+    <a href="#checker">The checker <span>what it flags</span></a>
+    <a href="#install">Install <span>git clone</span></a>
+    <a href="#docs">Documentation <span>guides</span></a>
+    <p class="group">Project</p>
+    <a href="#license">License <span>Apache-2.0</span></a>
+    <a href="#faq">FAQ <span>plain answers</span></a>
+    <a href="https://github.com/gwejhLabs/anti-aislop">GitHub
+      <span>repository</span></a>
+  </nav>
+</aside>
+
+<main id="top">
+<div class="wrap hero">
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow">For people who publish AI-assisted drafts</p>
+      <h1>Good writing names things, numbers, and consequences.
+        <span class="strike">Slop</span> names none of them.</h1>
+      <p class="lead">anti-aislop checks a draft before you publish it.
+        Generic phrases get flagged, claims without evidence get
+        questioned, and sentences that go in circles get cut. It only
+        flags. The final call stays with the writer.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#try">Check a draft now</a>
+        <a class="btn ghost" href="#install">Install the checker</a>
+      </div>
+      <div class="stats" aria-label="Project numbers">
+        <div><b>37</b><span>AI skills</span></div>
+        <div><b>6</b><span>kinds of finding</span></div>
+        <div><b>0</b><span>dependencies</span></div>
+        <div><b>1</b><span>Python file</span></div>
+      </div>
+    </div>
+    <div class="demo" id="try">
+      <h2>Try it here</h2>
+      <p class="muted">Paste a paragraph. The same rules as
+        <code>tools/check.py</code> run in your browser. Nothing leaves
+        this page.</p>
+      <label for="draft">Your draft</label>
+      <textarea id="draft" spellcheck="false"></textarea>
+      <div class="demo-row">
+        <button class="btn small" id="checkBtn" type="button">
+          Check this draft</button>
+        <button class="btn ghost small" id="sampleBtn" type="button">
+          Load a sloppy sample</button>
+        <button class="btn ghost small" id="clearBtn" type="button">
+          Clear</button>
+      </div>
+      <p class="skill-count" id="demoStatus" role="status">
+        No check run yet.</p>
+      <ul class="findings" id="findings"></ul>
+      <p class="demo-note">A clean result means no stock phrase, bare
+        claim, or stacked hedge was found. It does not prove the text
+        is true, and it is not an "AI percentage" score.</p>
+    </div>
+  </div>
+</div>
+
+<section id="features">
+<div class="wrap">
+  <p class="eyebrow">What it does</p>
+  <h2>Six rules, applied before publishing</h2>
+  <p class="lead">Our own docs kept sounding polished and saying
+    nothing. The problem was never grammar. It was the absence of facts
+    a reader could hold on to.</p>
+  <div class="grid bento">
+    <article class="card wide">
+      <span class="tag">Rule 1 and 2</span>
+      <h3>Say who does what, then prove it</h3>
+      <p>A number without context is not evidence. Give the comparison
+        and how you measured it: "build time fell from 5,669 ms to
+        263 ms on the same machine, median of three runs" can be
+        checked. "Significantly faster" cannot.</p>
+    </article>
+    <article class="card">
+      <span class="tag">Rule 3</span>
+      <h3>One term, one concept</h3>
+      <p>Do not rename things mid-document to sound varied. Readers
+        track names, not synonyms.</p>
+    </article>
+    <article class="card">
+      <span class="tag">Rule 4</span>
+      <h3>Examples must run</h3>
+      <p>Code in the docs was executed, or it is labelled an
+        illustration. Output shown matches output produced.</p>
+    </article>
+    <article class="card">
+      <span class="tag">Rule 5</span>
+      <h3>State limits plainly</h3>
+      <p>"Not tested on Windows" helps more than "supports many
+        platforms". The limit sits next to the claim, not in a
+        footnote.</p>
+    </article>
+    <article class="card">
+      <span class="tag">Rule 6</span>
+      <h3>Delete the portable sentence</h3>
+      <p>Any sentence that would stay true for every project carries
+        no information. Cut it and see what is left. That remainder
+        is the draft.</p>
+    </article>
+  </div>
+</div>
+</section>
+
+<section id="examples">
+<div class="wrap">
+  <p class="eyebrow">Before and after</p>
+  <h2>The same claim, with the facts put back</h2>
+  <p class="lead">Five pairs from the repository examples. The rewrite
+    is rarely longer. It is more specific.</p>
+  <div class="ba" id="baBox"></div>
+  <div class="demo-row" style="margin-top:18px">
+    <button class="btn ghost small" id="baPrev" type="button">
+      Previous pair</button>
+    <button class="btn ghost small" id="baNext" type="button">
+      Next pair</button>
+    <span class="muted" id="baCount" role="status"></span>
+  </div>
+</div>
+</section>
+
+<section id="skills">
+<div class="wrap">
+  <p class="eyebrow">Skill library</p>
+  <h2>37 skills, each with a checklist</h2>
+  <p class="lead">A skill here is a short working file: when to use it,
+    what to gather first, the steps, a worked example, and a checklist
+    to judge the result against. Search or filter, then open the file
+    on GitHub.</p>
+  <div class="skill-tools">
+    <input type="search" id="skillSearch"
+      placeholder="Search skills, for example logo or dialogue"
+      aria-label="Search skills">
+    <button class="chip" type="button" data-filter="all"
+      aria-pressed="true">All 37</button>
+    <button class="chip" type="button" data-filter="Generate and build"
+      aria-pressed="false">Generate and build</button>
+    <button class="chip" type="button" data-filter="Creative work"
+      aria-pressed="false">Creative work</button>
+  </div>
+  <p class="skill-count" id="skillCount" role="status"></p>
+  <div class="skill-grid" id="skillGrid">
+    <a class="skill" data-cat="Generate and build" data-name="logo and visual identity"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/logo/SKILL.md">
+      <span class="cat">Generate and build</span><b>Logo and visual identity</b>
+      <span>One shape idea, monochrome first, readable at 16 pixels.</span></a>
+    <a class="skill" data-cat="Generate and build" data-name="image generation"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/image/SKILL.md">
+      <span class="cat">Generate and build</span><b>Image generation</b>
+      <span>A brief with subject, light, and what must not appear.</span></a>
+    <a class="skill" data-cat="Generate and build" data-name="video generation"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/video/SKILL.md">
+      <span class="cat">Generate and build</span><b>Video generation</b>
+      <span>Shots, timing, and captions planned before rendering.</span></a>
+    <a class="skill" data-cat="Generate and build" data-name="voice generation"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/voice/SKILL.md">
+      <span class="cat">Generate and build</span><b>Voice generation</b>
+      <span>Script punctuation and pacing a narrator can breathe through.</span></a>
+    <a class="skill" data-cat="Generate and build" data-name="music generation"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/music/SKILL.md">
+      <span class="cat">Generate and build</span><b>Music generation</b>
+      <span>Tempo, key, and structure named before the first render.</span></a>
+    <a class="skill" data-cat="Generate and build" data-name="building websites"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/web/SKILL.md">
+      <span class="cat">Generate and build</span><b>Building websites</b>
+      <span>One main action, clear menu, mobile first, no overlap.</span></a>
+    <a class="skill" data-cat="Generate and build" data-name="ui design"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/ui/SKILL.md">
+      <span class="cat">Generate and build</span><b>UI design</b>
+      <span>Empty, filled, and error states shown, never hidden.</span></a>
+    <a class="skill" data-cat="Generate and build" data-name="code generation"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/code/SKILL.md">
+      <span class="cat">Generate and build</span><b>Code generation</b>
+      <span>The smallest change that passes a test you can run.</span></a>
+    <a class="skill" data-cat="Generate and build" data-name="documentation"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/docs/SKILL.md">
+      <span class="cat">Generate and build</span><b>Documentation</b>
+      <span>A runnable example before the feature list.</span></a>
+    <a class="skill" data-cat="Generate and build" data-name="prompt writing"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/prompt/SKILL.md">
+      <span class="cat">Generate and build</span><b>Prompt writing</b>
+      <span>Goal, material, limits, and the shape of a good answer.</span></a>
+    <a class="skill" data-cat="Generate and build" data-name="evaluating ai output"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/evaluation/SKILL.md">
+      <span class="cat">Generate and build</span><b>Evaluating AI output</b>
+      <span>A checklist and a corpus, not a feeling about quality.</span></a>
+    <a class="skill" data-cat="Generate and build" data-name="ai agents"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/agent/SKILL.md">
+      <span class="cat">Generate and build</span><b>AI agents</b>
+      <span>Tools, stop conditions, and what the agent must report.</span></a>
+    <a class="skill" data-cat="Generate and build" data-name="rag and document search"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/rag/SKILL.md">
+      <span class="cat">Generate and build</span><b>RAG and document search</b>
+      <span>Chunking and citations a reader can verify.</span></a>
+    <a class="skill" data-cat="Generate and build" data-name="data and analysis"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/data/SKILL.md">
+      <span class="cat">Generate and build</span><b>Data and analysis</b>
+      <span>The question first, then the table that answers it.</span></a>
+    <a class="skill" data-cat="Generate and build" data-name="ai security"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/security/SKILL.md">
+      <span class="cat">Generate and build</span><b>AI security</b>
+      <span>Secrets, prompt injection, and least-privilege tools.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="creative writing"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/creative-writing/SKILL.md">
+      <span class="cat">Creative work</span><b>Creative writing</b>
+      <span>Scene, want, and obstacle before pretty sentences.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="storytelling"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/storytelling/SKILL.md">
+      <span class="cat">Creative work</span><b>Storytelling</b>
+      <span>A character who wants something and pays for it.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="brainstorming"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/brainstorming/SKILL.md">
+      <span class="cat">Creative work</span><b>Brainstorming</b>
+      <span>Many options first, judgement after, criteria written down.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="worldbuilding"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/worldbuilding/SKILL.md">
+      <span class="cat">Creative work</span><b>Worldbuilding</b>
+      <span>Rules the world keeps even when nobody is watching.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="character"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/character/SKILL.md">
+      <span class="cat">Creative work</span><b>Character</b>
+      <span>Traits shown through choices, not a list of adjectives.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="dialogue"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/dialogue/SKILL.md">
+      <span class="cat">Creative work</span><b>Dialogue</b>
+      <span>Each line changes what the other person can do next.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="copywriting"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/copywriting/SKILL.md">
+      <span class="cat">Creative work</span><b>Copywriting</b>
+      <span>One reader, one problem, one piece of proof.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="branding"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/branding/SKILL.md">
+      <span class="cat">Creative work</span><b>Branding</b>
+      <span>Name, voice, and mark that survive a small screen.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="humanizer"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/humanizer/SKILL.md">
+      <span class="cat">Creative work</span><b>Humanizer</b>
+      <span>Stock phrases out, concrete nouns and numbers in.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="style and voice"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/style-voice/SKILL.md">
+      <span class="cat">Creative work</span><b>Style and voice</b>
+      <span>A voice profile an editor can apply twice.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="editing"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/editing/SKILL.md">
+      <span class="cat">Creative work</span><b>Editing</b>
+      <span>Cut the portable sentence, keep the fact.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="poetry"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/poetry/SKILL.md">
+      <span class="cat">Creative work</span><b>Poetry</b>
+      <span>Image and rhythm before rhyme scheme.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="screenwriting"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/screenwriting/SKILL.md">
+      <span class="cat">Creative work</span><b>Screenwriting</b>
+      <span>Action a camera can see, dialogue that earns its place.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="game design"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/game-design/SKILL.md">
+      <span class="cat">Creative work</span><b>Game design</b>
+      <span>A loop a player repeats because it pushes back.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="animation"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/animation/SKILL.md">
+      <span class="cat">Creative work</span><b>Animation</b>
+      <span>Timing and spacing before frame count.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="photography and visuals"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/photography/SKILL.md">
+      <span class="cat">Creative work</span><b>Photography and visuals</b>
+      <span>Light, distance, and the moment you waited for.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="social content"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/social-content/SKILL.md">
+      <span class="cat">Creative work</span><b>Social content</b>
+      <span>One post, one point, written for the feed it lands in.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="presentations"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/presentation/SKILL.md">
+      <span class="cat">Creative work</span><b>Presentations</b>
+      <span>One claim per slide, evidence under it.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="creative research"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/research-creative/SKILL.md">
+      <span class="cat">Creative work</span><b>Creative research</b>
+      <span>Sources gathered before opinions harden.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="idea evaluation"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/idea-evaluation/SKILL.md">
+      <span class="cat">Creative work</span><b>Idea evaluation</b>
+      <span>Cost, proof, and the cheapest test that could kill it.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="readme writing"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/readme/SKILL.md">
+      <span class="cat">Creative work</span><b>README writing</b>
+      <span>One plain sentence, a runnable example, honest limits.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="translation"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/translation/SKILL.md">
+      <span class="cat">Creative work</span><b>Translation</b>
+      <span>Meaning rebuilt in the target language, names and numbers kept.</span></a>
+  </div>
+  <div class="empty" id="skillEmpty" hidden>
+    No skill matches that search. Clear the search or pick "All 37".
+  </div>
+</div>
+</section>
+
+<section id="checker">
+<div class="wrap">
+  <p class="eyebrow">The checker</p>
+  <h2>What <code>tools/check.py</code> flags</h2>
+  <p class="lead">One Python file, no dependencies. It reads Markdown
+    and plain text, skips code blocks, URLs, and quotations, and prints
+    one line per finding. Exit code 1 when something was flagged, so it
+    can gate a publish step in CI.</p>
+  <div class="table-scroll">
+  <table>
+    <thead><tr><th>Finding</th><th>What triggers it</th>
+      <th>What to do</th></tr></thead>
+    <tbody>
+      <tr><td><code>stock-phrase</code></td>
+        <td>Phrases such as "cutting-edge", "seamless", or
+          "in today's fast-paced world", in English and Indonesian.</td>
+        <td>Replace with the thing itself: a name, a number, a
+          limit.</td></tr>
+      <tr><td><code>claim-without-number</code></td>
+        <td>"Significantly", "blazing fast", "world-class" on a line
+          with no digit.</td>
+        <td>Add the measurement and its comparison, or delete the
+          claim.</td></tr>
+      <tr><td><code>stacked-hedge</code></td>
+        <td>Two or more of "perhaps", "arguably", and their
+          Indonesian equivalents on one line.</td>
+        <td>Decide what you believe and say it once.</td></tr>
+      <tr><td><code>weak-words</code></td>
+        <td>Three or more of "very", "really", "just", "actually" on
+          one line.</td>
+        <td>Cut them. The sentence usually survives.</td></tr>
+      <tr><td><code>dash-overload</code></td>
+        <td>Three or more em dashes on one line.</td>
+        <td>Split the sentence. One aside per line is enough.</td></tr>
+      <tr><td><code>long-line</code></td>
+        <td>A prose line longer than 240 characters.</td>
+        <td>Break it where a reader would breathe.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted" style="margin-top:16px">Honest limit: the checker
+    reads phrases, not facts. A wrong number passes. A true sentence
+    with a stock phrase gets flagged. That trade is deliberate; the
+    writer decides.</p>
+</div>
+</section>
+
+<section id="install">
+<div class="wrap">
+  <p class="eyebrow">Install</p>
+  <h2>Clone it, run it on your own README</h2>
+  <p class="lead">Python 3 is the only requirement. There is no
+    package to install and no account to create.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="code-head"><span>Check a draft</span>
+        <button class="btn ghost small copy" type="button"
+          data-copy="git clone https://github.com/gwejhLabs/anti-aislop.git
+cd anti-aislop
+python3 tools/check.py README.md">Copy</button></div>
+<pre><code>git clone https://github.com/gwejhLabs/anti-aislop.git
+cd anti-aislop
+python3 tools/check.py README.md</code></pre>
+      <p class="muted" style="margin-top:14px">On this repository's
+        own README the output is <code>0 findings in 1 file</code>.
+        Run it on a folder with <code>docs/</code> as the argument,
+        or add <code>--json</code> for machine-readable output.</p>
+    </div>
+    <div class="card">
+      <div class="code-head"><span>Run the evaluation corpus</span>
+        <button class="btn ghost small copy" type="button"
+          data-copy="python3 eval/run.py">Copy</button></div>
+<pre><code>python3 eval/run.py</code></pre>
+      <p class="muted" style="margin-top:14px">The corpus holds one
+        sloppy text and one clean text. The run passes when the sloppy
+        text is flagged and the clean text is not. It is a smoke test
+        for the phrase lists, not a benchmark.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="docs">
+<div class="wrap">
+  <p class="eyebrow">Documentation</p>
+  <h2>Guides, templates, and prompts</h2>
+  <div class="grid three">
+    <article class="card"><span class="tag">Guide</span>
+      <h3><a href="https://github.com/gwejhLabs/anti-aislop/blob/main/docs/guide.md">The guide</a></h3>
+      <p>Markdown, web pages, descriptions, code comments, prompts,
+        and evaluation, in one file.</p></article>
+    <article class="card"><span class="tag">Checklist</span>
+      <h3><a href="https://github.com/gwejhLabs/anti-aislop/blob/main/docs/checklist.md">Before publishing</a></h3>
+      <p>Twelve boxes to tick before a draft goes public, including
+        reading it aloud once.</p></article>
+    <article class="card"><span class="tag">Web</span>
+      <h3><a href="https://github.com/gwejhLabs/anti-aislop/blob/main/docs/web.md">Writing web pages</a></h3>
+      <p>What a project page answers in its first ten seconds, and
+        what button labels owe the reader.</p></article>
+    <article class="card"><span class="tag">Descriptions</span>
+      <h3><a href="https://github.com/gwejhLabs/anti-aislop/blob/main/docs/description.md">Descriptions that say something</a></h3>
+      <p>Repository and product descriptions with a noun, a verb,
+        and a limit.</p></article>
+    <article class="card"><span class="tag">Voice</span>
+      <h3><a href="https://github.com/gwejhLabs/anti-aislop/blob/main/docs/voice.md">Voice profiles</a></h3>
+      <p>Technical, casual, release, and web voices in
+        <code>styles/</code>, ready to hand to a model.</p></article>
+    <article class="card"><span class="tag">Logo</span>
+      <h3><a href="https://github.com/gwejhLabs/anti-aislop/blob/main/docs/logo.md">Logo skill</a></h3>
+      <p>Monochrome first, one shape idea, tested at 16 pixels,
+        with a simple R as the worked example.</p></article>
+    <article class="card"><span class="tag">Templates</span>
+      <h3><a href="https://github.com/gwejhLabs/anti-aislop/tree/main/templates">README and landing templates</a></h3>
+      <p>Starting points with the example slot before the feature
+        list, where it belongs.</p></article>
+    <article class="card"><span class="tag">Prompts</span>
+      <h3><a href="https://github.com/gwejhLabs/anti-aislop/tree/main/prompts">Writing and revising prompts</a></h3>
+      <p>Prompts that ask for material and limits before asking for
+        prose.</p></article>
+    <article class="card"><span class="tag">Sources</span>
+      <h3><a href="https://github.com/gwejhLabs/anti-aislop/blob/main/docs/sources.md">Sources studied</a></h3>
+      <p>Projects read while building this, with their licenses.
+        Ideas were rebuilt, text was not copied.</p></article>
+  </div>
+</div>
+</section>
+
+<section id="license">
+<div class="wrap">
+  <p class="eyebrow">License</p>
+  <h2>Apache-2.0</h2>
+  <div class="grid">
+    <div class="card">
+      <p>Use it, change it, ship it in a commercial product. Keep the
+        license notice and state what you changed. The full text is in
+        <a href="https://github.com/gwejhLabs/anti-aislop/blob/main/LICENSE">LICENSE</a>.</p>
+      <p class="muted">Projects studied along the way keep their own
+        licenses, recorded in
+        <a href="https://github.com/gwejhLabs/anti-aislop/blob/main/THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a>.
+        Nothing here copies their code or text.</p>
+    </div>
+    <div class="card">
+      <h3>Status, stated plainly</h3>
+      <p>Young project, one maintainer team at gwejhLabs. The checker
+        and skills are used on our own repositories, including the
+        Gwejh Code README and this page. Windows is untested; the
+        checker is plain Python 3 and should run there, but nobody
+        has verified it yet.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="faq">
+<div class="wrap">
+  <p class="eyebrow">FAQ</p>
+  <h2>Plain answers</h2>
+  <details><summary>Does it rewrite my text for me?</summary>
+    <p>No. It flags lines and names the phrase. Rewriting is the
+      writer's job, because only the writer knows which fact belongs
+      in the sentence.</p></details>
+  <details><summary>Does it tell me what percentage is AI-written?</summary>
+    <p>No, and it will not. A percentage would be a claim without
+      evidence of exactly the kind this project flags.</p></details>
+  <details><summary>Which languages does the checker read?</summary>
+    <p>English and Indonesian phrase lists ship in
+      <code>tools/check.py</code>. Adding a language means adding
+      phrases to those lists; the rules around them stay the
+      same.</p></details>
+  <details><summary>Can I run it in CI?</summary>
+    <p>Yes. Exit code 1 means findings, 0 means clean, 2 means the
+      command was called wrong. Add <code>--json</code> when another
+      tool reads the output.</p></details>
+  <details><summary>How do I use a skill with my AI tool?</summary>
+    <p>Open the skill file and give it to the model as instructions,
+      together with your material: the goal, the audience, the limits.
+      A skill without material produces a tidy guess.</p></details>
+  <details><summary>Where do the skills come from?</summary>
+    <p>Open-source skill and writing projects were cloned, read, and
+      rebuilt in our own words. Each source and license is listed in
+      the third-party notices. Where a license was unclear, only the
+      idea was used.</p></details>
+</div>
+</section>
 </main>
+
+<footer>
+<div class="wrap">
+  <div class="footer-grid">
+    <div>
+      <a class="brand" href="#top">
+        <svg width="34" height="34" viewBox="0 0 32 32"
+          aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="#211d18"/>
+          <rect x="7" y="9" width="18" height="3" fill="#f7f3ea"/>
+          <rect x="7" y="15" width="12" height="3" fill="#f7f3ea"/>
+          <rect x="7" y="21" width="15" height="3" fill="#f7f3ea"/>
+          <path d="M5 26 L27 6" stroke="#d64545" stroke-width="3.4"
+            stroke-linecap="round"/>
+        </svg>
+        <span>anti-aislop</span>
+      </a>
+      <p class="muted" style="margin-top:14px">A checker, 37 AI
+        skills, and six rules for drafts that have to survive being
+        read.</p>
+    </div>
+    <div><h3>Use it</h3><ul>
+      <li><a href="#try">Try the checker</a></li>
+      <li><a href="#install">Install</a></li>
+      <li><a href="#checker">What it flags</a></li>
+      <li><a href="#examples">Before and after</a></li>
+    </ul></div>
+    <div><h3>Library</h3><ul>
+      <li><a href="#skills">37 skills</a></li>
+      <li><a href="#docs">Documentation</a></li>
+      <li><a href="https://github.com/gwejhLabs/anti-aislop/tree/main/templates">Templates</a></li>
+      <li><a href="https://github.com/gwejhLabs/anti-aislop/tree/main/prompts">Prompts</a></li>
+    </ul></div>
+    <div><h3>Project</h3><ul>
+      <li><a href="https://github.com/gwejhLabs/anti-aislop">GitHub repository</a></li>
+      <li><a href="#license">Apache-2.0 license</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="https://gwejhlabs.github.io/gwejh-code/">Gwejh Code</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-base">
+    <span>anti-aislop by gwejhLabs. Apache-2.0.</span>
+    <span>Good writing names things, numbers, and consequences.</span>
+  </div>
+</div>
+</footer>
+<script>
+(function(){
+"use strict";
+/* drawer */
+var drawer=document.getElementById("drawer");
+var scrim=document.getElementById("scrim");
+var menuBtn=document.getElementById("menuBtn");
+var closeBtn=document.getElementById("closeBtn");
+function setDrawer(open){
+  drawer.classList.toggle("open",open);
+  scrim.classList.toggle("open",open);
+  drawer.setAttribute("aria-hidden",String(!open));
+  menuBtn.setAttribute("aria-expanded",String(open));
+  if(open){closeBtn.focus();}
+}
+menuBtn.addEventListener("click",function(){setDrawer(true);});
+closeBtn.addEventListener("click",function(){
+  setDrawer(false); menuBtn.focus();});
+scrim.addEventListener("click",function(){setDrawer(false);});
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape"&&drawer.classList.contains("open")){
+    setDrawer(false); menuBtn.focus();
+  }
+});
+drawer.querySelectorAll("a").forEach(function(a){
+  a.addEventListener("click",function(){setDrawer(false);});
+});
+
+/* checker, same rules as tools/check.py */
+var STOCK=["inovatif","mutakhir","revolusioner","terdepan",
+  "solusi terbaik","pengalaman yang mulus","tanpa hambatan",
+  "di era digital","masa depan","perjalanan anda","delve","tapestry",
+  "meticulous","cutting-edge","game-changer","seamless","leverage",
+  "utilize","in today's fast-paced world","unlock the power",
+  "elevate your","penting untuk dicatat","perlu diingat bahwa",
+  "pada dasarnya","dalam dunia yang","solusi lengkap","satu atap",
+  "berbagai perbaikan","peningkatan kinerja","pengalaman pengguna yang",
+  "it is important to note","in conclusion","furthermore","moreover",
+  "additionally"];
+var CLAIMS=["signifikan","sangat cepat","terbaik","tercepat","paling",
+  "significantly","blazing fast","best-in-class","world-class"];
+var HEDGES=["mungkin","barangkali","sepertinya","perhaps","arguably"];
+var WEAK=["sangat","amat","begitu","really","very","just","actually"];
+function countWord(line,word){
+  var m=line.match(new RegExp("\\b"+word+"\\b","g"));
+  return m?m.length:0;
+}
+function checkText(text){
+  var findings=[], inFence=false;
+  text.split("\n").forEach(function(raw,i){
+    var line=raw.trim();
+    if(line.indexOf("```")===0){inFence=!inFence; return;}
+    if(inFence||line.indexOf(">")===0){return;}
+    line=line.replace(/`[^`]*`/g,"").replace(/https?:\/\/\S+/g,"");
+    var low=line.toLowerCase(), n=i+1;
+    STOCK.forEach(function(p){
+      if(low.indexOf(p)>=0){
+        findings.push({line:n,kind:"stock phrase",detail:p});
+      }
+    });
+    CLAIMS.forEach(function(p){
+      if(low.indexOf(p)>=0&&!/\d/.test(line)){
+        findings.push({line:n,kind:"claim without a number",
+          detail:p});
+      }
+    });
+    var hedges=0;
+    HEDGES.forEach(function(h){
+      hedges+=low.split(h).length-1;});
+    if(hedges>=2){
+      findings.push({line:n,kind:"stacked hedges",
+        detail:hedges+" on one line"});
+    }
+    var weak=0;
+    WEAK.forEach(function(w){weak+=countWord(low,w);});
+    if(weak>=3){
+      findings.push({line:n,kind:"weak words",
+        detail:weak+" on one line"});
+    }
+    var dashes=low.split("\u2014").length-1;
+    if(dashes>=3){
+      findings.push({line:n,kind:"dash overload",
+        detail:dashes+" em dashes"});
+    }
+    if(line.length>240){
+      findings.push({line:n,kind:"long line",
+        detail:line.length+" characters"});
+    }
+  });
+  return findings;
+}
+var draft=document.getElementById("draft");
+var findingsBox=document.getElementById("findings");
+var demoStatus=document.getElementById("demoStatus");
+var SAMPLE="In today's fast-paced world, our cutting-edge platform "+
+  "delivers a seamless experience.\n"+
+  "Performance improves significantly, and it is important to note "+
+  "that users will really just love it very much.\n"+
+  "Furthermore, we leverage world-class technology to elevate your "+
+  "journey.";
+function runCheck(){
+  var text=draft.value;
+  findingsBox.innerHTML="";
+  if(!text.trim()){
+    demoStatus.textContent="Nothing to check. Paste a paragraph, "+
+      "or load the sloppy sample.";
+    return;
+  }
+  var found=checkText(text);
+  if(found.length===0){
+    demoStatus.textContent="0 findings. No stock phrase, bare "+
+      "claim, or stacked hedge on these lines.";
+    var li=document.createElement("li");
+    li.className="clean";
+    li.textContent="Clean by these rules. Truth is still your job.";
+    findingsBox.appendChild(li);
+    return;
+  }
+  demoStatus.textContent=found.length+
+    (found.length===1?" finding.":" findings.")+
+    " Each line below names the phrase to replace.";
+  found.forEach(function(f){
+    var li=document.createElement("li");
+    var b=document.createElement("b");
+    b.textContent="Line "+f.line+" — "+f.kind+": ";
+    li.appendChild(b);
+    li.appendChild(document.createTextNode(
+      "\u201C"+f.detail+"\u201D"));
+    findingsBox.appendChild(li);
+  });
+}
+document.getElementById("checkBtn")
+  .addEventListener("click",runCheck);
+document.getElementById("sampleBtn")
+  .addEventListener("click",function(){
+    draft.value=SAMPLE; runCheck(); draft.focus();
+  });
+document.getElementById("clearBtn")
+  .addEventListener("click",function(){
+    draft.value=""; findingsBox.innerHTML="";
+    demoStatus.textContent="Cleared. No check run yet.";
+    draft.focus();
+  });
+
+/* before and after */
+var PAIRS=[
+ {title:"Empty claim",
+  before:"An innovative, cutting-edge solution for your modern "+
+    "programming needs.",
+  after:"The Gwejh Code compiler. A built program is one static "+
+    "executable, with no separate runtime.",
+  why:"The rewrite names the product and the one fact a user "+
+    "feels: nothing else to install."},
+ {title:"Number without context",
+  before:"Performance improves significantly.",
+  after:"Build time fell from 5,669 ms to 263 ms on the same "+
+    "machine, median of three runs.",
+  why:"Two numbers, one machine, one method. A reader can repeat "+
+    "the measurement."},
+ {title:"Hidden limit",
+  before:"Supports many platforms.",
+  after:"Linux x86-64 and ARM64. Windows and macOS are untested.",
+  why:"The limit sits in the same sentence as the claim, where a "+
+    "reader deciding to download will see it."},
+ {title:"Web button",
+  before:"Start your journey now.",
+  after:"Download version 1.3.1.",
+  why:"The label states the result of the click and the version "+
+    "that will arrive."},
+ {title:"Code comment",
+  before:"// function to process the data",
+  after:"// sort before saving; readers rely on this order",
+  why:"The first comment repeats the code. The second records the "+
+    "reason a future editor must not break."}
+];
+var baIndex=0;
+var baBox=document.getElementById("baBox");
+var baCount=document.getElementById("baCount");
+function showPair(){
+  var p=PAIRS[baIndex];
+  baBox.innerHTML="";
+  [["before","Before",p.before],["after","After",p.after]]
+  .forEach(function(part){
+    var card=document.createElement("article");
+    card.className="card "+part[0];
+    var head=document.createElement("div");
+    head.className="head";
+    head.textContent=part[1]+" — "+p.title;
+    var body=document.createElement("div");
+    body.className="body";
+    var text=document.createElement("p");
+    text.textContent=part[2];
+    body.appendChild(text);
+    if(part[0]==="after"){
+      var why=document.createElement("p");
+      why.className="why";
+      why.textContent=p.why;
+      body.appendChild(why);
+    }
+    card.appendChild(head); card.appendChild(body);
+    baBox.appendChild(card);
+  });
+  baCount.textContent="Pair "+(baIndex+1)+" of "+PAIRS.length;
+}
+document.getElementById("baPrev").addEventListener("click",function(){
+  baIndex=(baIndex+PAIRS.length-1)%PAIRS.length; showPair();});
+document.getElementById("baNext").addEventListener("click",function(){
+  baIndex=(baIndex+1)%PAIRS.length; showPair();});
+showPair();
+
+/* skill search and filter */
+var search=document.getElementById("skillSearch");
+var chips=document.querySelectorAll(".chip");
+var cards=document.querySelectorAll(".skill");
+var skillCount=document.getElementById("skillCount");
+var skillEmpty=document.getElementById("skillEmpty");
+var activeFilter="all";
+function applyFilter(){
+  var q=search.value.trim().toLowerCase(), shown=0;
+  cards.forEach(function(card){
+    var okCat=activeFilter==="all"||
+      card.getAttribute("data-cat")===activeFilter;
+    var okText=!q||
+      card.textContent.toLowerCase().indexOf(q)>=0;
+    var show=okCat&&okText;
+    card.style.display=show?"":"none";
+    if(show){shown++;}
+  });
+  skillCount.textContent="Showing "+shown+" of 37 skills.";
+  skillEmpty.hidden=shown!==0;
+}
+search.addEventListener("input",applyFilter);
+chips.forEach(function(chip){
+  chip.addEventListener("click",function(){
+    activeFilter=chip.getAttribute("data-filter");
+    chips.forEach(function(c){
+      c.setAttribute("aria-pressed",
+        String(c===chip));
+    });
+    applyFilter();
+  });
+});
+applyFilter();
+
+/* copy buttons, with visible state */
+document.querySelectorAll(".copy").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    var text=btn.getAttribute("data-copy");
+    function done(){
+      btn.textContent="Copied";
+      setTimeout(function(){btn.textContent="Copy";},2000);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done,function(){
+        btn.textContent="Copy failed";
+      });
+    }else{
+      btn.textContent="Copy failed";
+    }
+  });
+});
+})();
+</script>
 </body>
 </html>
