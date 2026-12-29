@@ -1,6 +1,6 @@
 ---
 name: logo
-description: Logo dan identitas visual. Pakai saat tugasnya logo dan identitas visual.
+description: Logo and visual identity: one shape idea, monochrome first, readable at 16 pixels.
 ---
 
 # Logo dan identitas visual

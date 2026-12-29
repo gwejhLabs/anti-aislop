@@ -1,6 +1,6 @@
 ---
 name: music
-description: Generate musik. Pakai saat tugasnya generate musik.
+description: Music generation with tempo, key, and structure named before rendering.
 ---
 
 # Generate musik

@@ -1,6 +1,6 @@
 ---
 name: translation
-description: Translate a draft without flattening its voice. Use when a text moves between languages and must still read like a person wrote it.
+description: Translation that rebuilds meaning and keeps names and numbers exact.
 ---
 
 # Translation

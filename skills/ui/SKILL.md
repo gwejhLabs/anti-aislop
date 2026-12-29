@@ -1,6 +1,6 @@
 ---
 name: ui
-description: Desain UI. Pakai saat tugasnya desain ui.
+description: UI design with empty, filled, and error states shown, never hidden.
 ---
 
 # Desain UI

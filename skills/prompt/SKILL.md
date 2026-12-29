@@ -1,6 +1,6 @@
 ---
 name: prompt
-description: Menulis prompt. Pakai saat tugasnya menulis prompt.
+description: Prompt writing: goal, material, limits, and the shape of a good answer.
 ---
 
 # Menulis prompt

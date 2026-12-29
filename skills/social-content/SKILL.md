@@ -1,3 +1,8 @@
+---
+name: social-content
+description: Social content: one post, one point, written for its feed.
+---
+
 # Konten sosial
 
 Dipakai untuk posting, caption, seri konten.

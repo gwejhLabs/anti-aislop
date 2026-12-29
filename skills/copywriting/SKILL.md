@@ -1,3 +1,8 @@
+---
+name: copywriting
+description: Copywriting: one reader, one problem, one piece of proof.
+---
+
 # Copywriting
 
 Dipakai untuk landing, iklan, deskripsi produk.

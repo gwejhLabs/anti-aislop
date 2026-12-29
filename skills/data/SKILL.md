@@ -1,6 +1,6 @@
 ---
 name: data
-description: Data dan analisis. Pakai saat tugasnya data dan analisis.
+description: Data and analysis: the question first, then the table that answers it.
 ---
 
 # Data dan analisis

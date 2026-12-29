@@ -1,6 +1,6 @@
 ---
 name: image
-description: Generate gambar. Pakai saat tugasnya generate gambar.
+description: Image generation with a brief that names subject, light, and exclusions.
 ---
 
 # Generate gambar

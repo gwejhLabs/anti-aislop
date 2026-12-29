@@ -1,3 +1,8 @@
+---
+name: photography
+description: Photography and visuals: light, distance, and the waited-for moment.
+---
+
 # Fotografi dan visual
 
 Dipakai untuk foto produk dan konten.

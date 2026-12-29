@@ -1,6 +1,6 @@
 ---
 name: rag
-description: RAG dan pencarian dokumen. Pakai saat tugasnya rag dan pencarian dokumen.
+description: RAG and document search with chunking and citations a reader can verify.
 ---
 
 # RAG dan pencarian dokumen

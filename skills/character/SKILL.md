@@ -1,3 +1,8 @@
+---
+name: character
+description: Character shown through choices, not a list of adjectives.
+---
+
 # Karakter
 
 Dipakai untuk tokoh fiksi dan maskot.

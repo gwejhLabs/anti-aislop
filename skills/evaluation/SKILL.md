@@ -1,6 +1,6 @@
 ---
 name: evaluation
-description: Evaluasi hasil AI. Pakai saat tugasnya evaluasi hasil ai.
+description: Evaluating AI output against a checklist and a corpus, not a feeling.
 ---
 
 # Evaluasi hasil AI

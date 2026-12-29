@@ -1,3 +1,8 @@
+---
+name: screenwriting
+description: Screenwriting: action a camera can see, dialogue that earns its place.
+---
+
 # Skenario
 
 Dipakai untuk film pendek, video, animasi.

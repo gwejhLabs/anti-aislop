@@ -1,3 +1,8 @@
+---
+name: humanizer
+description: Humanizer: stock phrases out, concrete nouns and numbers in.
+---
+
 # Humanizer
 
 Dipakai untuk menghilangkan jejak tulisan AI.

@@ -1,3 +1,8 @@
+---
+name: brainstorming
+description: Brainstorming: many options first, judgement after, criteria written down.
+---
+
 # Brainstorming
 
 Dipakai untuk mencari ide yang tidak rata-rata.

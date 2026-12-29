@@ -1,3 +1,8 @@
+---
+name: readme
+description: README writing: one plain sentence, a runnable example, honest limits.
+---
+
 # README writing
 
 Use for a project README that reads like established open-source projects, not generated filler.

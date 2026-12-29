@@ -1,3 +1,8 @@
+---
+name: research-creative
+description: Creative research: sources gathered before opinions harden.
+---
+
 # Riset kreatif
 
 Dipakai untuk referensi sebelum berkarya.

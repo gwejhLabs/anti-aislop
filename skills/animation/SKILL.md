@@ -1,3 +1,8 @@
+---
+name: animation
+description: Animation: timing and spacing before frame count.
+---
+
 # Animasi
 
 Dipakai untuk animasi 2D/3D dan gerak UI.

@@ -1,3 +1,8 @@
+---
+name: dialogue
+description: Dialogue where each line changes what the other person can do next.
+---
+
 # Dialog
 
 Dipakai untuk percakapan tokoh dan naskah.

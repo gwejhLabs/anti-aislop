@@ -1,3 +1,8 @@
+---
+name: idea-evaluation
+description: Idea evaluation: cost, proof, and the cheapest test that could kill it.
+---
+
 # Evaluasi ide
 
 Dipakai untuk memilih ide terbaik.

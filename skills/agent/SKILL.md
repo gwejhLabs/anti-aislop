@@ -1,6 +1,6 @@
 ---
 name: agent
-description: Agen AI. Pakai saat tugasnya agen ai.
+description: AI agents with named tools, stop conditions, and reporting duties.
 ---
 
 # Agen AI

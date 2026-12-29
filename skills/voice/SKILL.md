@@ -1,6 +1,6 @@
 ---
 name: voice
-description: Generate suara. Pakai saat tugasnya generate suara.
+description: Voice generation with script punctuation and pacing a narrator can breathe through.
 ---
 
 # Generate suara

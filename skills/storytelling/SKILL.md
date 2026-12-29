@@ -1,3 +1,8 @@
+---
+name: storytelling
+description: Storytelling: a character who wants something and pays for it.
+---
+
 # Storytelling
 
 Dipakai untuk cerita produk, presentasi, video.

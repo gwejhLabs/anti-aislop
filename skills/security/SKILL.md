@@ -1,6 +1,6 @@
 ---
 name: security
-description: Keamanan AI. Pakai saat tugasnya keamanan ai.
+description: AI security: secrets, prompt injection, and least-privilege tools.
 ---
 
 # Keamanan AI

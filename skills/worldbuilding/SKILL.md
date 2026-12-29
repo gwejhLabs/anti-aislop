@@ -1,3 +1,8 @@
+---
+name: worldbuilding
+description: Worldbuilding: rules the world keeps even when nobody is watching.
+---
+
 # Worldbuilding
 
 Dipakai untuk dunia fiksi, game, seri.

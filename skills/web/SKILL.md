@@ -1,6 +1,6 @@
 ---
 name: web
-description: Membangun web. Pakai saat tugasnya membangun web.
+description: Building websites: one main action, clear menu, mobile first, no overlap.
 ---
 
 # Membangun web

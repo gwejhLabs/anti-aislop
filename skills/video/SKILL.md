@@ -1,6 +1,6 @@
 ---
 name: video
-description: Generate video. Pakai saat tugasnya generate video.
+description: Video generation planned as shots, timing, and captions before rendering.
 ---
 
 # Generate video

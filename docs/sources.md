@@ -41,3 +41,14 @@ Pola dokumentasi bahasa mapan juga dipelajari dari repo publik Rust, Go, Zig, da
 | [adeonir/agent-skills](https://github.com/adeonir/agent-skills) | Brainstorm, copywriting, storytelling produk | tanpa berkas lisensi jelas, hanya idenya dipelajari |
 | [anthropics/skills](https://github.com/anthropics/skills) | Algorithmic art, canvas design, brand guidelines, theme factory | per skill |
 | [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | Peta ekosistem skill agen | MIT |
+
+## Sumber skill desain dan pengelolaan berkas
+
+| Proyek | Yang dipelajari | Lisensi |
+| --- | --- | --- |
+| [Owl-Listener/designer-skills](https://github.com/Owl-Listener/designer-skills) | Kritik desain, warna, tipografi, form, aksesibilitas, riset UX | MIT |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | Belajar selera dari koreksi, koreografi animasi, gestur | MIT |
+| [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | Detail antarmuka: keadaan, umpan balik, permukaan, ikon | MIT |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Sistem desain dari jenis proyek: warna, tipografi, layout | MIT |
+| [blader/humanizer](https://github.com/blader/humanizer) | Pola tulisan AI: kontras panggung, triad paksa, klaim membengkak | MIT |
+| [mulosbron/writing-skills](https://github.com/mulosbron/writing-skills) | Story bible, kartu adegan, artikel, penerbitan | tanpa berkas lisensi jelas, hanya idenya dipelajari |

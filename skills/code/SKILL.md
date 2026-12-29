@@ -1,6 +1,6 @@
 ---
 name: code
-description: Generate kode. Pakai saat tugasnya generate kode.
+description: Code generation: the smallest change that passes a test you can run.
 ---
 
 # Generate kode

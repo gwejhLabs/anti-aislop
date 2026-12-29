@@ -1,3 +1,8 @@
+---
+name: style-voice
+description: Style and voice: a profile an editor can apply twice.
+---
+
 # Gaya dan suara
 
 Dipakai untuk suara merek dan penulis.

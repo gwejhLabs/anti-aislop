@@ -1,3 +1,8 @@
+---
+name: editing
+description: Editing: cut the portable sentence, keep the fact.
+---
+
 # Editing
 
 Dipakai untuk revisi naskah dan dokumen.

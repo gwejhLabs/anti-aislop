@@ -1,6 +1,6 @@
 # AI skill library
 
-37 skills for work where an AI draft tends to sound polished and say
+53 skills for work where an AI draft tends to sound polished and say
 nothing. Each skill is one folder with a SKILL.md: when to use it, what to
 gather first, the steps, a worked example, and a checklist.
 
@@ -24,6 +24,18 @@ The text is original to gwejhLabs. Sources studied are recorded in
 - [RAG and document search](rag/SKILL.md)
 - [Data and analysis](data/SKILL.md)
 - [AI security](security/SKILL.md)
+- [File and folder organization](file-organization/SKILL.md)
+- [File cleanup and junk handling](file-cleanup/SKILL.md)
+- [Design critique](design-critique/SKILL.md)
+- [Typography](typography/SKILL.md)
+- [Colour system](color-system/SKILL.md)
+- [Data visualization](data-visualization/SKILL.md)
+- [Accessibility](accessibility/SKILL.md)
+- [Form design](form-design/SKILL.md)
+- [Microcopy](microcopy/SKILL.md)
+- [Design taste](design-taste/SKILL.md)
+- [Motion choreography](motion-choreography/SKILL.md)
+- [Usability testing](usability-testing/SKILL.md)
 
 ## Creative work
 
@@ -49,3 +61,7 @@ The text is original to gwejhLabs. Sources studied are recorded in
 - [Idea evaluation](idea-evaluation/SKILL.md)
 - [README writing](readme/SKILL.md)
 - [Translation](translation/SKILL.md)
+- [Story bible and continuity](story-bible/SKILL.md)
+- [Scene craft](scene-craft/SKILL.md)
+- [Article writing](article-writing/SKILL.md)
+- [Publishing and submission](publishing/SKILL.md)

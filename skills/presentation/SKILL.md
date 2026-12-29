@@ -1,3 +1,8 @@
+---
+name: presentation
+description: Presentations: one claim per slide, evidence under it.
+---
+
 # Presentasi
 
 Dipakai untuk slide dan pitch.

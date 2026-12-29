@@ -1,6 +1,6 @@
 ---
 name: docs
-description: Dokumentasi. Pakai saat tugasnya dokumentasi.
+description: Documentation with a runnable example before the feature list.
 ---
 
 # Dokumentasi

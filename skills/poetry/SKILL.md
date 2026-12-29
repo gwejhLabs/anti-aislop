@@ -1,3 +1,8 @@
+---
+name: poetry
+description: Poetry: image and rhythm before rhyme scheme.
+---
+
 # Puisi
 
 Dipakai untuk puisi dan lirik.

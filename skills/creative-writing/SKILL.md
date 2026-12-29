@@ -1,3 +1,8 @@
+---
+name: creative-writing
+description: Creative writing: scene, want, and obstacle before pretty sentences.
+---
+
 # Menulis kreatif
 
 Dipakai untuk fiksi, puisi, naskah pendek.

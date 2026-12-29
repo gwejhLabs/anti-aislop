@@ -1,3 +1,8 @@
+---
+name: game-design
+description: Game design: a loop a player repeats because it pushes back.
+---
+
 # Desain game
 
 Dipakai untuk game dan level.

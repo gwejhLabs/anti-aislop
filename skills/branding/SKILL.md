@@ -1,3 +1,8 @@
+---
+name: branding
+description: Branding: name, voice, and mark that survive a small screen.
+---
+
 # Branding
 
 Dipakai untuk nama, identitas, posisi merek.
