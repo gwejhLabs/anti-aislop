@@ -1,53 +1,42 @@
 # anti-aislop
 
-Tulisan yang bagus menyebut benda, angka, dan akibatnya. anti-aislop membantu memeriksa draf sebelum diterbitkan: frasa generik ditandai, klaim tanpa bukti ditanya, dan kalimat yang berputar-putar dipangkas.
+Good writing names things, numbers, and consequences. anti-aislop checks a draft before you publish it: generic phrases get flagged, claims without evidence get questioned, and sentences that go in circles get cut.
 
-Toolkit ini lahir dari kebutuhan nyata di proyek gwejhLabs.
-Dokumentasi, halaman web, dan deskripsi rilis sering terdengar rapi tetapi kosong.
-Masalahnya bukan tata bahasa, melainkan tidak ada fakta yang bisa dipegang pembaca.
+It exists because our own docs kept sounding polished and saying nothing. The problem was never grammar. It was the absence of facts a reader could hold on to.
 
-## Pakai
+## Use it
 
 ```sh
 python3 tools/check.py README.md
 python3 tools/check.py docs/ --json
 ```
 
-Pemeriksa hanya menandai. Ia tidak menulis ulang teks dan tidak memberi skor "persentase AI". Keputusan akhir tetap di penulis, karena konteks menentukan apakah sebuah frasa memang tepat.
+The checker only flags. It does not rewrite your text and it does not hand out an "AI percentage" score. The final call stays with the writer, because context decides whether a phrase is right.
 
-## Isi
+## What is inside
 
-- [Panduan](docs/guide.md) untuk Markdown, web, deskripsi, dan komentar kode.
-- [Checklist](docs/checklist.md) sebelum menerbitkan.
-- [Contoh sebelum dan sesudah](examples/before-after.md).
-- [Template README](templates/README.md) dan [template halaman web](templates/website.html).
-- [Menulis halaman web](docs/web.md), [deskripsi](docs/description.md), [gaya kata](docs/voice.md), dan [evaluasi](docs/evaluation.md).
-- Profil suara di `styles/`: teknis, santai, rilis, web.
-- Prompt siap pakai di `prompts/` untuk menulis dan merevisi.
-- Korpus evaluasi di `eval/`, jalankan `python3 eval/run.py`.
-- [Perpustakaan skill AI](skills/README.md): logo, gambar, video, suara, musik, web, UI, kode, dokumentasi, prompt, evaluasi, agen, RAG, data, keamanan.
-- [Skill logo](docs/logo.md) dan [contoh R simple](examples/logo-r.svg).
-- [Sumber yang dipelajari](docs/sources.md) dan [pemberitahuan pihak ketiga](THIRD_PARTY_NOTICES.md).
+- [Guide](docs/guide.md) for Markdown, web pages, descriptions, and code comments.
+- [Checklist](docs/checklist.md) to run before publishing.
+- [Before and after examples](examples/before-after.md).
+- [README template](templates/README.md) and [web page template](templates/website.html).
+- Writing [web pages](docs/web.md), [descriptions](docs/description.md), [voice](docs/voice.md), and [evaluation](docs/evaluation.md).
+- Voice profiles in `styles/`: technical, casual, release, web.
+- Ready prompts in `prompts/` for writing and revising.
+- An evaluation corpus in `eval/`; run `python3 eval/run.py`.
+- [AI skill library](skills/README.md): 36 skills, from logo and image generation
+  to creative writing, storytelling, copywriting, and README writing.
+- [Logo skill](docs/logo.md) with a [simple R example](examples/logo-r.svg).
+- [Sources studied](docs/sources.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
-## Aturan ringkas
+## Rules in short
 
-1. Sebut siapa melakukan apa.
-2. Angka tanpa konteks belum jadi bukti. Tulis pembanding dan cara mengukurnya.
-3. Satu istilah untuk satu konsep. Jangan berganti nama di tengah dokumen.
-4. Contoh harus bisa dijalankan, atau diberi label contoh ilustrasi.
-5. Batasan ditulis apa adanya. "Belum diuji di Windows" lebih berguna daripada "mendukung berbagai platform".
-6. Hapus kalimat yang tetap benar untuk proyek apa pun. Kalimat seperti itu tidak memberi informasi.
+1. Say who does what.
+2. A number without context is not evidence. Give the comparison and how you measured it.
+3. One term for one concept. Do not rename things mid-document.
+4. Examples must run, or be labelled as illustrations.
+5. State limits plainly. "Not tested on Windows" helps more than "supports many platforms".
+6. Delete any sentence that would stay true for every project. It carries no information.
 
-## English
+## License
 
-Good writing names things, numbers, and consequences. anti-aislop checks a draft before publication: stock phrases get flagged, unsupported claims get questioned, and circular sentences get cut.
-
-```sh
-python3 tools/check.py README.md
-```
-
-The checker only flags. It does not rewrite text and it does not score how "AI-like" a draft is. Context decides whether a phrase fits, and that call stays with the writer.
-
-## Lisensi
-
-Apache-2.0. Lihat [LICENSE](LICENSE). Gagasan dari proyek lain dicatat di [docs/sources.md](docs/sources.md); kode dan teks di repo ini ditulis untuk anti-aislop.
+Apache-2.0. See [LICENSE](LICENSE).

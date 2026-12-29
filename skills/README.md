@@ -42,3 +42,4 @@ Isinya orisinal untuk gwejhLabs; sumber dicatat di THIRD_PARTY_NOTICES.md.
 - [Presentasi](presentation/SKILL.md)
 - [Riset kreatif](research-creative/SKILL.md)
 - [Evaluasi ide](idea-evaluation/SKILL.md)
+- [README writing](readme/SKILL.md)
