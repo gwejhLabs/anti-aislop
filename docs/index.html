@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>anti-aislop — check the draft before you publish it</title>
-<meta name="description" content="A checker, 59 AI skills, and six editing rules that flag generic phrases and claims without evidence before you publish. English and Indonesian.">
+<meta name="description" content="A checker, 59 AI skills, and six editing rules that flag generic phrases and claims without evidence before you publish. English checker, Indonesian companion interface.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FFFFFF'/%3E%3Crect width='32' height='9' fill='%23000000'/%3E%3Crect x='4' y='14' width='18' height='4' fill='%23FFE600'/%3E%3Crect x='4' y='21' width='14' height='3.4' fill='%23000000'/%3E%3Crect x='4' y='27' width='20' height='3.4' fill='%23000000'/%3E%3Cpath d='M3 29 L29 12' stroke='%23D92323' stroke-width='3.6'/%3E%3C/svg%3E">
 <style>
 /* anti-aislop: a newsroom desk mid-edit, not a landing page.
@@ -371,7 +371,7 @@ p,li,td,th,a,summary{overflow-wrap:break-word}
       <p class="ledger" aria-label="Project facts">
         <span><b>59</b> <span data-i18n="ledSkills">skills</span></span><span class="sep">/</span>
         <span><b>7</b> <span data-i18n="ledKinds">kinds of finding</span></span><span class="sep">/</span>
-        <span><b>1</b> <span data-i18n="ledFile">Python file, 170 lines</span></span><span class="sep">/</span>
+        <span><b>1</b> <span data-i18n="ledFile">Python file, 175 lines</span></span><span class="sep">/</span>
         <span><b>0</b> <span data-i18n="ledDeps">dependencies</span></span><span class="sep">/</span>
         <span>Apache-2.0</span>
       </p>
@@ -379,7 +379,7 @@ p,li,td,th,a,summary{overflow-wrap:break-word}
     <figure class="proof" aria-label="A marked-up sample draft">
       <p class="sheet-head" data-i18n="proofHead">PROOF No. 1 — SAMPLE DRAFT, MARKED BY tools/check.py</p>
       <p><s>In today's fast-paced world</s>, our <s>cutting-edge</s> platform delivers a <s>seamless</s> experience. <span class="ins" data-i18n="proofIns1">^which platform? what does it do?</span></p>
-      <p>Performance improves <s>significantly</s><span class="ins" data-i18n="proofIns2"> ^by how much, measured how?</span></p>
+      <p>Performance improves <s>significantly</s>, and <s>it is important to note</s> that users will <s>really</s> <s>just</s> love it <s>very</s> much.<span class="ins" data-i18n="proofIns2"> ^by how much, measured how?</span></p>
       <p><s>Furthermore</s>, we <s>leverage</s> <s>world-class</s> technology to <s>elevate your</s> journey.</p>
       <span class="stamp">SLOP 80/100</span>
       <p class="sheet-foot" data-i18n="proofFoot">10 findings on 3 lines. Score and count are the checker's own output on this exact text; paste it below and count again.</p>
@@ -410,7 +410,7 @@ p,li,td,th,a,summary{overflow-wrap:break-word}
         <button class="btn quiet" id="clearBtn" type="button" data-i18n="btnClear">Clear the box</button>
       </div>
       <ul class="findings" id="findings"></ul>
-      <p class="demo-note" data-i18n="demoNote">Code blocks, URLs, and quoted lines are skipped, in the browser port and in the Python original. English and Indonesian phrase lists both run on every check.</p>
+      <p class="demo-note" data-i18n="demoNote">Code blocks, URLs, and quoted lines are skipped, in the browser port and in the Python original. The phrase lists are English; the ID toggle translates this page, not the checker.</p>
     </div>
   </div>
 </div>
@@ -448,9 +448,9 @@ p,li,td,th,a,summary{overflow-wrap:break-word}
 
   <article class="pair">
     <div><h3 data-i18n="p1t">EMPTY CLAIM</h3>
-      <p class="before">An innovative, <s>cutting-edge</s> solution for your modern programming needs.</p>
+      <p class="before">An <s>innovative</s>, <s>cutting-edge</s> solution for your modern programming needs.</p>
       <p class="after"><span class="arrow">→</span> The Gwejh Code compiler. A built program is one static executable, with no separate runtime.</p>
-      <p class="score">check.py: 8 → 0</p></div>
+      <p class="score">check.py: 16 → 0</p></div>
     <p class="why" data-i18n="p1w">The rewrite names the product and the one fact a user feels: nothing else to install.</p>
   </article>
   <article class="pair">
@@ -588,31 +588,31 @@ p,li,td,th,a,summary{overflow-wrap:break-word}
       <th data-i18n="thDo">What to do</th>
     </tr></thead>
     <tbody>
-      <tr><td><code>frasa-generik</code></td>
-        <td data-i18n="t1">Stock phrases in English and Indonesian, from “cutting-edge” to “di era digital”.</td>
+      <tr><td><code>stock-phrase</code></td>
+        <td data-i18n="t1">English stock phrases, from “cutting-edge” to “in the digital age”.</td>
         <td class="pts">+8</td>
         <td data-i18n="t1d">Replace with the thing itself: a name, a number, a limit.</td></tr>
-      <tr><td><code>klaim-tanpa-angka</code></td>
-        <td data-i18n="t2">A claim word such as “significantly” or “terbaik” on a line with no digit.</td>
+      <tr><td><code>claim-without-number</code></td>
+        <td data-i18n="t2">A claim word such as “significantly” or “unmatched” on a line with no digit.</td>
         <td class="pts">+10</td>
         <td data-i18n="t2d">Add the measurement and its comparison, or delete the claim.</td></tr>
-      <tr><td><code>kontras-panggung</code></td>
-        <td data-i18n="t3">The staged contrast frame: “not just X, it's Y”, “bukan cuma X, tapi Y”.</td>
+      <tr><td><code>staged-contrast</code></td>
+        <td data-i18n="t3">The staged contrast frame: “not just X, it's Y”, “not only X, but also Y”.</td>
         <td class="pts">+12</td>
         <td data-i18n="t3d">Keep it only when someone truly holds the opposite view.</td></tr>
-      <tr><td><code>ragu-berlapis</code></td>
-        <td data-i18n="t4">Two or more hedges on one line: “perhaps”, “arguably”, “mungkin”, “sepertinya”.</td>
+      <tr><td><code>stacked-hedges</code></td>
+        <td data-i18n="t4">Two or more hedges on one line: “perhaps”, “arguably”, “maybe”, “possibly”.</td>
         <td class="pts">+6</td>
         <td data-i18n="t4d">Decide what you believe and say it once.</td></tr>
-      <tr><td><code>kata-lemah-berlebih</code></td>
-        <td data-i18n="t5">Three or more weak words on one line: “very”, “really”, “just”, “sangat”.</td>
+      <tr><td><code>excess-weak-words</code></td>
+        <td data-i18n="t5">Three or more weak words on one line: “very”, “really”, “just”, “truly”.</td>
         <td class="pts">+4</td>
         <td data-i18n="t5d">Cut them. The sentence usually survives.</td></tr>
-      <tr><td><code>tanda-pisah-berlebih</code></td>
+      <tr><td><code>excess-dashes</code></td>
         <td data-i18n="t6">Three or more em dashes on one line.</td>
         <td class="pts">+4</td>
         <td data-i18n="t6d">Split the sentence. One aside per line is enough.</td></tr>
-      <tr><td><code>baris-panjang</code></td>
+      <tr><td><code>long-line</code></td>
         <td data-i18n="t7">A prose line longer than 240 characters.</td>
         <td class="pts">+3</td>
         <td data-i18n="t7d">Break it where a reader would breathe.</td></tr>
@@ -638,13 +638,13 @@ python3 tools/check.py README.md" data-i18n="copy">Copy commands</button></div>
 <pre><code>git clone https://github.com/gwejhLabs/anti-aislop.git
 cd anti-aislop
 python3 tools/check.py README.md</code></pre>
-      <p class="muted" data-i18n="inOut">On this repository's own README the output is <code>0 temuan di 1 berkas</code> with <code>--score</code> reporting 0/100. Point it at a folder to check every Markdown file inside, add <code>--json</code> for machine-readable output, or <code>--compare before.md after.md</code> to catch numbers and qualifiers lost in an edit.</p>
+      <p class="muted" data-i18n="inOut">On this repository's own README the output is <code>0 findings in 1 file</code> with <code>--score</code> reporting 0/100. Point it at a folder to check every Markdown file inside, add <code>--json</code> for machine-readable output, or <code>--compare before.md after.md</code> to catch numbers and qualifiers lost in an edit.</p>
     </div>
     <div>
       <div class="code-head"><span data-i18n="inEval">Run the evaluation corpus</span>
         <button class="copy" type="button" data-copy="python3 eval/run.py" data-i18n="copy2">Copy command</button></div>
 <pre><code>python3 eval/run.py</code></pre>
-      <p class="muted" data-i18n="inEvalBody">The corpus holds one sloppy text and one clean text, both Indonesian examples kept as test data for the Indonesian phrase lists. The run passes when the sloppy text is flagged (14 findings) and the clean text is not (0). It is a smoke test for the phrase lists, not a benchmark.</p>
+      <p class="muted" data-i18n="inEvalBody">The corpus holds one sloppy text and one clean text, both English test data for the phrase lists. The run passes when the sloppy text is flagged (16 findings) and the clean text is not (0). It is a smoke test for the phrase lists, not a benchmark.</p>
     </div>
   </div>
 </div>
@@ -706,7 +706,7 @@ python3 tools/check.py README.md</code></pre>
   <details><summary data-i18n="q2">Does it tell me what percentage is AI-written?</summary>
     <p data-i18n="a2">No, and it will not. A percentage would be a claim without evidence, exactly the kind this project flags. The score counts rule findings, nothing more.</p></details>
   <details><summary data-i18n="q3">Which languages does the checker read?</summary>
-    <p data-i18n="a3">English and Indonesian phrase lists ship in <code>tools/check.py</code>. Adding a language means adding phrases to those lists; the rules around them stay the same.</p></details>
+    <p data-i18n="a3">The phrase lists in <code>tools/check.py</code> are English. Adding a language means adding phrases to those lists; the rules around them stay the same. The ID toggle on this page translates the interface only.</p></details>
   <details><summary data-i18n="q4">Can I run it in CI?</summary>
     <p data-i18n="a4">Yes. Exit code 1 means findings, 0 means clean, 2 means the command was called wrong. Add <code>--json</code> when another tool reads the output.</p></details>
   <details><summary data-i18n="q5">How do I use a skill with my AI tool?</summary>
@@ -751,7 +751,7 @@ navSkills2:"59 skill",navInstall2:"Pasang",navDocs2:"Panduan",
 h1:"Tulisan yang baik menyebut benda, angka, dan akibat. <span class=\"strike\">Slop</span> tidak menyebut satu pun.",
 lead:"anti-aislop membaca draf sebelum kamu menerbitkannya dan menandainya seperti editor: frasa generik dicoret, klaim tanpa bukti ditanya di margin. Alat ini hanya menandai. Keputusan akhir tetap di penulis.",
 ctaCheck:"Periksa draf di halaman ini",ctaClone:"Atau clone pemeriksanya",
-ledSkills:"skill",ledKinds:"jenis temuan",ledFile:"berkas Python, 170 baris",
+ledSkills:"skill",ledKinds:"jenis temuan",ledFile:"berkas Python, 175 baris",
 ledDeps:"dependensi",
 proofHead:"PROOF No. 1 — DRAF CONTOH, DITANDAI tools/check.py",
 proofIns1:"^platform apa? kerjanya apa?",
@@ -764,7 +764,7 @@ demoIdle:"Belum ada pemeriksaan.",
 draftLabel:"Drafmu, satu paragraf cukup",
 btnCheck:"Periksa draf ini",btnSample:"Muat contoh proof No. 1",
 btnClear:"Kosongkan kotak",
-demoNote:"Blok kode, URL, dan baris kutipan dilewati, di porting browser maupun Python aslinya. Daftar frasa Inggris dan Indonesia dua-duanya jalan di tiap pemeriksaan.",
+demoNote:"Blok kode, URL, dan baris kutipan dilewati, di porting browser maupun Python aslinya. Daftar frasanya bahasa Inggris; toggle ID menerjemahkan halaman ini, bukan pemeriksanya.",
 rulesH:"Enam aturan, dipakai sebelum terbit",
 rulesSide:"Dokumen kami sendiri terdengar rapi dan tidak mengatakan apa-apa. Masalahnya bukan tata bahasa. Masalahnya ketiadaan fakta yang bisa dipegang pembaca.",
 r1h:"Sebut siapa melakukan apa",
@@ -800,15 +800,15 @@ gBuild:"Generate dan bangun",gCreative:"Kerja kreatif",
 chH:"Yang ditandai <code>tools/check.py</code>",
 chSide:"Satu berkas Python, tanpa dependensi. Ia membaca Markdown dan teks polos, melewati blok kode, URL, dan kutipan, lalu mencetak satu baris per temuan. Kode keluar 1 bila ada yang ditandai, jadi bisa menjaga langkah terbit di CI.",
 thFinding:"Temuan",thTrigger:"Pemicunya",thPoints:"Poin",thDo:"Yang dilakukan",
-t1:"Frasa generik bahasa Inggris dan Indonesia, dari “cutting-edge” sampai “di era digital”.",
+t1:"Frasa generik bahasa Inggris, dari “cutting-edge” sampai “in the digital age”.",
 t1d:"Ganti dengan bendanya sendiri: nama, angka, batas.",
-t2:"Kata klaim seperti “significantly” atau “terbaik” di baris tanpa angka.",
+t2:"Kata klaim seperti “significantly” atau “unmatched” di baris tanpa angka.",
 t2d:"Tambahkan pengukuran dan pembandingnya, atau hapus klaimnya.",
-t3:"Rangka kontras panggung: “not just X, it's Y”, “bukan cuma X, tapi Y”.",
+t3:"Rangka kontras panggung: “not just X, it's Y”, “not only X, but also Y”.",
 t3d:"Simpan hanya bila ada pihak yang sungguh memegang pandangan sebaliknya.",
-t4:"Dua kata ragu atau lebih di satu baris: “perhaps”, “arguably”, “mungkin”, “sepertinya”.",
+t4:"Dua kata ragu atau lebih di satu baris: “perhaps”, “arguably”, “maybe”, “possibly”.",
 t4d:"Putuskan yang kamu yakini, katakan sekali.",
-t5:"Tiga kata lemah atau lebih di satu baris: “very”, “really”, “just”, “sangat”.",
+t5:"Tiga kata lemah atau lebih di satu baris: “very”, “really”, “just”, “truly”.",
 t5d:"Potong. Kalimatnya biasanya bertahan.",
 t6:"Tiga tanda pisah panjang atau lebih di satu baris.",
 t6d:"Pecah kalimatnya. Satu sisipan per baris cukup.",
@@ -818,9 +818,9 @@ chNote:"Skor adalah jumlah poin, dibatasi 100. Tiap poin tertelusur ke satu atur
 inH:"Clone, jalankan di README-mu sendiri",
 inSide:"Python 3 satu-satunya syarat. Tidak ada paket yang dipasang dan tidak ada akun yang dibuat.",
 inClone:"Periksa draf dari terminalmu",copy:"Salin perintah",copy2:"Salin perintah",
-inOut:"Di README repo ini keluarannya <code>0 temuan di 1 berkas</code>, skor 0/100. Arahkan ke folder untuk memeriksa semua Markdown di dalamnya. <code>--json</code> untuk keluaran mesin; <code>--compare</code> menangkap angka yang hilang saat edit.",
+inOut:"Di README repo ini keluarannya <code>0 findings in 1 file</code>, skor 0/100. Arahkan ke folder untuk memeriksa semua Markdown di dalamnya. <code>--json</code> untuk keluaran mesin; <code>--compare</code> menangkap angka yang hilang saat edit.",
 inEval:"Jalankan korpus evaluasi",
-inEvalBody:"Korpusnya berisi satu teks slop dan satu teks bersih, dua-duanya contoh bahasa Indonesia sebagai data uji daftar frasa Indonesia. Jalan ini lulus bila teks slop ditandai (14 temuan) dan teks bersih tidak (0). Ini tes asap untuk daftar frasa, bukan benchmark.",
+inEvalBody:"Korpusnya berisi satu teks slop dan satu teks bersih, dua-duanya data uji bahasa Inggris untuk daftar frasa. Jalan ini lulus bila teks slop ditandai (16 temuan) dan teks bersih tidak (0). Ini tes asap untuk daftar frasa, bukan benchmark.",
 docH:"Panduan, template, prompt",
 docSide:"Sisa laci meja ini. Tiap berkas berdiri sendiri; mulai dari panduan atau checklist.",
 d1:"Panduan",d1d:"Markdown, halaman web, deskripsi, komentar kode, prompt, dan evaluasi, dalam satu berkas.",
@@ -844,7 +844,7 @@ a1:"Tidak. Ia menandai baris dan menyebut frasanya. Menulis ulang adalah kerja p
 q2:"Apakah alat ini memberi tahu berapa persen tulisan AI?",
 a2:"Tidak, dan tidak akan. Persentase semacam itu adalah klaim tanpa bukti, persis jenis yang ditandai proyek ini. Skornya menghitung temuan aturan, tidak lebih.",
 q3:"Bahasa apa saja yang dibaca pemeriksa?",
-a3:"Daftar frasa Inggris dan Indonesia ada di <code>tools/check.py</code>. Menambah bahasa berarti menambah frasa ke daftar itu; aturan di sekelilingnya tetap sama.",
+a3:"Daftar frasa di <code>tools/check.py</code> berbahasa Inggris. Menambah bahasa berarti menambah frasa ke daftar itu; aturan di sekelilingnya tetap sama. Toggle ID di halaman ini hanya menerjemahkan antarmukanya.",
 q4:"Bisakah dijalankan di CI?",
 a4:"Bisa. Kode keluar 1 berarti ada temuan, 0 berarti bersih, 2 berarti perintahnya salah panggil. Tambahkan <code>--json</code> bila alat lain yang membaca keluarannya.",
 q5:"Bagaimana memakai skill dengan alat AI saya?",
@@ -906,36 +906,39 @@ document.getElementById("langId").addEventListener("click",
    Same STOCK / CLAIMS / HEDGES / WEAK lists, same contrast
    patterns, same WEIGHTS, same 0-100 score. If check.py changes,
    change this too; the sample above must keep scoring 80. */
-var STOCK=["inovatif","mutakhir","revolusioner","terdepan",
-  "solusi terbaik","pengalaman yang mulus","tanpa hambatan",
-  "di era digital","masa depan","perjalanan anda","delve","tapestry",
-  "meticulous","cutting-edge","game-changer","seamless","leverage",
-  "utilize","in today's fast-paced world","unlock the power",
-  "elevate your","penting untuk dicatat","perlu diingat bahwa",
-  "pada dasarnya","dalam dunia yang","solusi lengkap","satu atap",
-  "berbagai perbaikan","peningkatan kinerja","pengalaman pengguna yang",
-  "it is important to note","in conclusion","furthermore","moreover",
-  "additionally"];
-var CLAIMS=["signifikan","sangat cepat","terbaik","tercepat","paling",
-  "significantly","blazing fast","best-in-class","world-class"];
-var HEDGES=["mungkin","barangkali","sepertinya","perhaps","arguably"];
-var WEAK=["sangat","amat","begitu","really","very","just","actually"];
+var STOCK=["innovative","state-of-the-art","revolutionary",
+  "industry-leading","ultimate solution","frictionless experience",
+  "without friction","in the digital age","future-proof",
+  "embark on a journey","delve","tapestry","meticulous","cutting-edge",
+  "game-changer","seamless","leverage","utilize",
+  "in today's fast-paced world","unlock the power","elevate your",
+  "it's worth noting","keep in mind that","at the end of the day",
+  "in a world where","all-in-one","under one roof",
+  "various improvements","enhanced performance",
+  "exceptional user experience","it is important to note",
+  "in conclusion","furthermore","moreover","additionally"];
+var CLAIMS=["dramatically","lightning-fast","unmatched","the fastest",
+  "second to none","significantly","blazing fast","best-in-class",
+  "world-class"];
+var HEDGES=["maybe","possibly","presumably","perhaps","arguably"];
+var WEAK=["extremely","incredibly","truly","really","very","just",
+  "actually"];
 var CONTRAST=[
-  /\bbukan\s+(cuma|hanya|sekadar)\b[^.!?]{0,80}\b(tapi|melainkan)\b/i,
+  /\bnot only\b[^.!?]{0,80}\bbut also\b/i,
   /\bnot\s+(just|only|merely)\b[^.!?]{0,80}\b(but|it's)\b/i,
   /\bit's not\b[^.!?]{0,60},\s*it's\b/i];
-var WEIGHTS={"frasa-generik":8,"klaim-tanpa-angka":10,
-  "kontras-panggung":12,"ragu-berlapis":6,"kata-lemah-berlebih":4,
-  "tanda-pisah-berlebih":4,"baris-panjang":3};
+var WEIGHTS={"stock-phrase":8,"claim-without-number":10,
+  "staged-contrast":12,"stacked-hedges":6,"excess-weak-words":4,
+  "excess-dashes":4,"long-line":3};
 var KIND_LABEL={
-  en:{"frasa-generik":"stock phrase","klaim-tanpa-angka":"claim without a number",
-    "kontras-panggung":"staged contrast","ragu-berlapis":"stacked hedges",
-    "kata-lemah-berlebih":"weak words","tanda-pisah-berlebih":"dash overload",
-    "baris-panjang":"long line"},
-  id:{"frasa-generik":"frasa generik","klaim-tanpa-angka":"klaim tanpa angka",
-    "kontras-panggung":"kontras panggung","ragu-berlapis":"ragu berlapis",
-    "kata-lemah-berlebih":"kata lemah berlebih",
-    "tanda-pisah-berlebih":"tanda pisah berlebih","baris-panjang":"baris panjang"}};
+  en:{"stock-phrase":"stock phrase","claim-without-number":"claim without a number",
+    "staged-contrast":"staged contrast","stacked-hedges":"stacked hedges",
+    "excess-weak-words":"weak words","excess-dashes":"dash overload",
+    "long-line":"long line"},
+  id:{"stock-phrase":"frasa generik","claim-without-number":"klaim tanpa angka",
+    "staged-contrast":"kontras panggung","stacked-hedges":"ragu berlapis",
+    "excess-weak-words":"kata lemah berlebih",
+    "excess-dashes":"tanda pisah berlebih","long-line":"baris panjang"}};
 function countWord(line,word){
   var m=line.match(new RegExp("\\b"+word+"\\b","g"));
   return m?m.length:0;
@@ -948,32 +951,32 @@ function checkText(text){
     var line=raw.replace(/`[^`]*`/g,"").replace(/https?:\/\/\S+/g,"");
     var low=line.toLowerCase(),n=i+1;
     STOCK.forEach(function(p){
-      if(low.indexOf(p)>=0)findings.push({line:n,kind:"frasa-generik",detail:p});
+      if(low.indexOf(p)>=0)findings.push({line:n,kind:"stock-phrase",detail:p});
     });
     CLAIMS.forEach(function(p){
       if(low.indexOf(p)>=0&&!/\d/.test(line))
-        findings.push({line:n,kind:"klaim-tanpa-angka",detail:p});
+        findings.push({line:n,kind:"claim-without-number",detail:p});
     });
     var hedges=0;
     HEDGES.forEach(function(h){hedges+=low.split(h).length-1;});
-    if(hedges>=2)findings.push({line:n,kind:"ragu-berlapis",
+    if(hedges>=2)findings.push({line:n,kind:"stacked-hedges",
       detail:hedges+(lang==="id"?" di satu baris":" on one line")});
     var weak=0;
     WEAK.forEach(function(w){weak+=countWord(low,w);});
-    if(weak>=3)findings.push({line:n,kind:"kata-lemah-berlebih",
+    if(weak>=3)findings.push({line:n,kind:"excess-weak-words",
       detail:weak+(lang==="id"?" di satu baris":" on one line")});
     var dashes=low.split("—").length-1;
-    if(dashes>=3)findings.push({line:n,kind:"tanda-pisah-berlebih",
+    if(dashes>=3)findings.push({line:n,kind:"excess-dashes",
       detail:dashes+(lang==="id"?" tanda pisah":" em dashes")});
     for(var c=0;c<CONTRAST.length;c++){
       if(CONTRAST[c].test(line)){
-        findings.push({line:n,kind:"kontras-panggung",
-          detail:lang==="id"?"rangka bukan-cuma-X-tapi-Y"
+        findings.push({line:n,kind:"staged-contrast",
+          detail:lang==="id"?"rangka not-just-X-it's-Y"
             :"not-just-X-it's-Y frame"});
         break;
       }
     }
-    if(line.length>240)findings.push({line:n,kind:"baris-panjang",
+    if(line.length>240)findings.push({line:n,kind:"long-line",
       detail:line.length+(lang==="id"?" karakter":" characters")});
   });
   return findings;

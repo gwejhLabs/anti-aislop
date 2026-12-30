@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Measure the checker: the slop corpus must be flagged, the clean corpus silent.
 
-Both corpus texts are Indonesian examples (test data for the Indonesian
-phrase lists), kept in Indonesian on purpose.
+Both corpus texts are English test data for the phrase lists.
 """
 import subprocess
 import sys

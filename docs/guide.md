@@ -20,11 +20,9 @@ knows the machine, the workload, and the previous number.
 
 A page heading names the result, not a mood. "Compiles a large program in
 263 ms" beats a slogan about feeling the future of programming.
-(Indonesian example: "Rasakan masa depan pemrograman".)
 
 One page, one main task. Buttons name the result of the action:
 "Download version 1.3.1", not "Start your journey".
-(Indonesian example: "Mulai perjalanan Anda".)
 
 Design can be slop too. Purple gradients, glass cards, and emoji icons on
 every heading are defaults chosen without a reason. Pick one accent and one

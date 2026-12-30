@@ -5,8 +5,9 @@ that matter. The `eval/` folder holds a small corpus for measuring that.
 
 ## How to measure
 
-The corpus texts are Indonesian examples, kept in Indonesian on purpose:
-they are test data for the Indonesian phrase lists, not documentation.
+The corpus texts are English test data for the phrase lists, not
+documentation. The run passes when the slop text is flagged
+(16 findings) and the clean text is not (0).
 
 - Slop corpus (`eval/slop.md`): a paragraph written deliberately generic.
   The checker must flag most of its lines.
@@ -21,7 +22,7 @@ Run `python3 eval/run.py` to see the result for the first two corpora.
 ## Rules for judging findings
 
 A checker finding names an observed habit; it does not guess who wrote the
-text. "Stock phrase: inovatif" (Indonesian for "innovative") is a finding
+text. "Stock phrase: innovative" is a finding
 someone can act on. "AI detected, 87%" is not.
 
 The final judgement stays human: read the draft aloud, mark sentences nobody

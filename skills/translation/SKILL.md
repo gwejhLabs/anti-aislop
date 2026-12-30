@@ -28,8 +28,9 @@ guess with good spelling.
 
 ## Example
 
-Source: `Performa meningkat secara signifikan.`
-Weak: `Performance improves significantly.`
+Source sentence, translated word for word:
+`Performance improves significantly.`
+Weak: keeping that sentence as the finished translation.
 Working: "Build time fell from 5,669 ms to 263 ms on the same machine,
 median of three runs." The number was in the source notes; the adjective
 was not evidence in either language.

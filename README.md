@@ -23,9 +23,9 @@ The checker only flags. It does not rewrite your text and it does not hand out a
 - Voice profiles in `styles/`: `technical.md`, `casual.md`, `release.md`, `web.md`.
 - Ready prompts in `prompts/`: `write.md`, `revise.md`, and `logo.md`.
 - An evaluation corpus in `eval/` (`slop.md`, `clean.md`); run `python3 eval/run.py`.
-  The corpus texts are Indonesian examples, kept as test data for the
-  Indonesian phrase lists. The website carries the Indonesian companion
-  text behind its ID toggle; repository files are English first.
+  The corpus texts are English test data for the phrase lists. The
+  website carries an Indonesian companion interface behind its ID
+  toggle; repository files, examples, and test data are English.
 - [AI skill library](skills/README.md): 59 skills, from logo and image generation
   to creative writing, storytelling, copywriting, translation,
   and README writing.

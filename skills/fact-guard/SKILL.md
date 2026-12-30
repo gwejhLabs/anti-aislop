@@ -24,21 +24,18 @@ impression.
    jokes, confessions, choices, direct address.
 2. Protect the facts before polishing. Numbers, units, dates, names,
    prices, quotations, links, and citations do not change. Words that
-   narrow a fact stay too. Indonesian qualifiers kept as examples:
-   hingga, minimal, maksimal, sekitar, hanya, rata-rata. English ones:
-   up to, at least, only.
+   narrow a fact stay too: up to, at least, at most, around, only,
+   on average.
 3. Certainty and duty do not shift. A possibility does not become a
    certainty, a plan does not become a result, a duty does not soften
    into a suggestion, and a suggestion does not rise into a duty. Roles
    stay too: helping to answer is not answering.
 4. Do not invent. Experience, feelings, customers, numbers, or sources
    the writer did not give are not added. A missing fact is left as a
-   visible gap, for example [fill in: how many orders?] or, in an
-   Indonesian draft, [isi: kata pembeli sesudahnya], or the sentence is
-   cut. Thin notes produce a short text.
+   visible gap, for example [fill in: how many orders?], or the
+   sentence is cut. Thin notes produce a short text.
 5. The machine frame goes, the writer does not. The staged-contrast
-   frame (the Indonesian bukan-cuma-X-tapi-Y pattern, in English
-   not-just-X-but-Y) is cut unless someone truly holds the opposite
+   frame (not-just-X-but-Y) is cut unless someone truly holds the opposite
    view. Warmth, a specific sign-off, and a seller's promise are
    content, not decoration.
 6. Two passes. Pass one writes the first version. Pass two quotes the
@@ -54,13 +51,11 @@ impression.
 
 ## Example
 
-Indonesian example, kept in Indonesian on purpose:
-
-> Before: refund kami mengalami transformasi menyeluruh dan kini
-> jauh lebih cepat dari sebelumnya.
+> Before: our refund process has undergone a complete transformation
+> and is now much faster than before.
 >
-> After: refund sekarang 4 hari, sebelumnya 9 hari.
-> [isi: tanggal portal baru dibuka]
+> After: refunds now take 4 days, previously 9 days.
+> [fill in: date the new portal opens]
 
 The number stays, the empty claim leaves, and a fact that does not exist
 yet becomes a gap, not an invention.

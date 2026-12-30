@@ -1,34 +1,34 @@
 # Before and after
 
-The pairs below are Indonesian examples, kept in Indonesian on purpose:
-they show the checker and the rules working on Indonesian drafts.
+Five pairs. The before line is the generic version; the after line puts
+the fact back.
 
 ## Empty claim
 
-Before: "Solusi inovatif dan mutakhir untuk kebutuhan pemrograman modern Anda."
+Before: "An innovative, cutting-edge solution for your modern programming needs."
 
-After: "Compiler bahasa Gwejh Code. Program hasil build satu executable statis, tanpa runtime terpisah."
+After: "The Gwejh Code compiler. A built program is one static executable, with no separate runtime."
 
 ## Number without context
 
-Before: "Performa meningkat secara signifikan."
+Before: "Performance improves significantly."
 
-After: "Build program whatGw turun dari 5.669 ms menjadi 263 ms pada VPS yang sama, median tiga kali jalan."
+After: "Build time fell from 5,669 ms to 263 ms on the same machine, median of three runs."
 
 ## Hidden limits
 
-Before: "Mendukung berbagai platform."
+Before: "Supports many platforms."
 
-After: "Linux x86-64 dan ARM64. Windows dan macOS belum diuji."
+After: "Linux x86-64 and ARM64. Windows and macOS are untested."
 
 ## Web button
 
-Before: "Mulai perjalanan Anda sekarang."
+Before: "Start your journey now."
 
-After: "Unduh versi 1.3.1."
+After: "Download version 1.3.1."
 
 ## Code comment
 
-Before: `// fungsi untuk memproses data`
+Before: `// function to process the data`
 
-After: `// urutkan sebelum disimpan, pembaca mengandalkan urutan ini`
+After: `// sort before saving; readers rely on this order`

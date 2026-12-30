@@ -11,8 +11,7 @@ what the tool is and what it does not do.
 
 Avoid opening with an adjective. An opening such as "An innovative toolkit
 for..." delays the information to the fourth word, and the adjective cannot
-be verified. (Indonesian example of the same fault: "Toolkit inovatif
-untuk...".)
+be verified.
 
 ## Package description
 
@@ -30,7 +29,7 @@ Group by consequence for the user, not by file changed:
 - Known unfinished: limits that remain, written honestly.
 
 "Various fixes and improvements" is an empty sentence. Name the fixes or
-delete the line. (Indonesian example: "Berbagai perbaikan dan peningkatan".)
+delete the line.
 
 ## Descriptions for AI
 

@@ -34,9 +34,7 @@ The full profiles live in the `styles/` folder:
 ## Habits that mark slop
 
 - An opener about "in today's fast-paced digital era" and its relatives.
-  (Indonesian example: "Di era digital yang serba cepat ini".)
 - `It is important to note that` before something unimportant.
-  (Indonesian example: "Penting untuk dicatat bahwa".)
 - A conclusion that repeats the opening in other words.
 - A list of three things that are really one thing.
 - A long dash in every sentence, replacing the full stop that belongs there.
