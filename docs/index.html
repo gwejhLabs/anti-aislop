@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache">
 <title>anti-aislop — check the draft before you publish it</title>
 <meta name="description"
   content="A checker, 54 AI skills, and writing rules that flag generic
@@ -93,7 +94,7 @@ header{position:sticky; top:0; z-index:40;
 .drawer .group{margin:18px 12px 4px; font-size:.78rem; font-weight:700;
   letter-spacing:.12em; text-transform:uppercase; color:var(--muted)}
 /* hero */
-.hero{padding:64px 0 24px}
+.hero{padding-top:64px; padding-bottom:24px}
 .hero-grid{display:grid; gap:36px; grid-template-columns:1fr}
 @media(min-width:960px){
   .hero-grid{grid-template-columns:1.05fr .95fr; align-items:start}
@@ -238,12 +239,13 @@ pre{max-width:100%}
 .header-actions{flex:none}
 @media(max-width:560px){
   body{font-size:16px}
-  .wrap{padding:0 20px}
+  .wrap{padding-left:24px; padding-right:24px}
+  .wrap.hero,.wrap.header-in{padding-left:24px; padding-right:24px}
   .demo,.card,.skill{padding:20px}
   .stats{gap:16px 20px}
   .hero-actions{gap:12px}
   section{padding:48px 0 8px}
-  .hero{padding:36px 0 16px}
+  .hero{padding-top:36px; padding-bottom:16px}
   h1{font-size:clamp(1.9rem,9vw,2.4rem)}
   h2{font-size:clamp(1.45rem,7vw,1.9rem)}
   .lead{font-size:1.05rem}
