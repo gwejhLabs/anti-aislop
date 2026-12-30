@@ -58,3 +58,13 @@ Pola dokumentasi bahasa mapan juga dipelajari dari repo publik Rust, Go, Zig, da
 | Proyek | Yang dipelajari | Lisensi |
 | --- | --- | --- |
 | [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) | Skor slop 0-100 tertelusur aturan, celah [fill in] bila fakta hilang, penjaga angka/pembatas/kewajiban, ceritakan ulang lawan perbaiki | MIT |
+
+## Sumber belajar aktif, chart, dan selera desain
+
+| Proyek | Yang dipelajari | Lisensi |
+| --- | --- | --- |
+| [shuo4476-ship-it/muse-active-learning](https://github.com/shuo4476-ship-it/muse-active-learning) | Cek ingatan dulu, riset celah, uji dengan izin, promosi metode jadi skill | MIT |
+| [larashero3-dotcom/lieflat-charts](https://github.com/larashero3-dotcom/lieflat-charts) | Mode chart/deck/laporan, satu tata bahasa visual, satuan asli | PolyForm Noncommercial 1.0.0, pack penuh berbayar; hanya gagasan, tanpa templat/aset |
+| [google/skills](https://github.com/google/skills) | Skill resmi per produk dalam format SKILL.md, pasang seperlunya | Apache-2.0 |
+| [felipebasurto/unslop-ui](https://github.com/felipebasurto/unslop-ui) | Membuang tanda dekoratif generik, laporan potongan | MIT |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Lantai desain keras, tema sebagai bahan, audit tanda mesin | MIT |

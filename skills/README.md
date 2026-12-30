@@ -1,6 +1,6 @@
 # AI skill library
 
-54 skills for work where an AI draft tends to sound polished and say
+59 skills for work where an AI draft tends to sound polished and say
 nothing. Each skill is one folder with a SKILL.md: when to use it, what to
 gather first, the steps, a worked example, and a checklist.
 
@@ -36,6 +36,11 @@ The text is original to gwejhLabs. Sources studied are recorded in
 - [Design taste](design-taste/SKILL.md)
 - [Motion choreography](motion-choreography/SKILL.md)
 - [Usability testing](usability-testing/SKILL.md)
+- [Active learning](active-learning/SKILL.md)
+- [Editorial charts](editorial-charts/SKILL.md)
+- [Official product skills](product-skills/SKILL.md)
+- [Interface cleanup](interface-cleanup/SKILL.md)
+- [Design floor and themes](design-floor/SKILL.md)
 
 ## Creative work
 
