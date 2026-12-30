@@ -39,7 +39,7 @@ p{margin:0 0 1em}
 a{color:var(--violet-dark)}
 :focus-visible{outline:3px solid var(--violet); outline-offset:2px;
   border-radius:6px}
-.wrap{max-width:1120px; margin:0 auto; padding:0 20px}
+.wrap{max-width:1120px; margin:0 auto; padding:0 24px}
 section{padding:72px 0 8px}
 .eyebrow{font-size:.82rem; font-weight:700; letter-spacing:.14em;
   text-transform:uppercase; color:var(--violet-dark); margin-bottom:10px}
@@ -238,7 +238,10 @@ pre{max-width:100%}
 .header-actions{flex:none}
 @media(max-width:560px){
   body{font-size:16px}
-  .wrap{padding:0 16px}
+  .wrap{padding:0 20px}
+  .demo,.card,.skill{padding:20px}
+  .stats{gap:16px 20px}
+  .hero-actions{gap:12px}
   section{padding:48px 0 8px}
   .hero{padding:36px 0 16px}
   h1{font-size:clamp(1.9rem,9vw,2.4rem)}
@@ -254,7 +257,6 @@ pre{max-width:100%}
     font-size:.92rem; white-space:nowrap}
   .hero h1 .strike{white-space:normal}
   .hero-actions .btn{flex:1 1 100%}
-  .demo,.card{padding:18px}
   .skill-tools input[type="search"]{flex:1 1 100%}
   th,td{padding:12px 14px}
   details{padding:14px 16px}
