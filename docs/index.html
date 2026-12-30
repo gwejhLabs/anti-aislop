@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>anti-aislop — check the draft before you publish it</title>
 <meta name="description"
-  content="A checker, 53 AI skills, and writing rules that flag generic
+  content="A checker, 54 AI skills, and writing rules that flag generic
   phrases and claims without evidence before you publish.">
 <link rel="icon"
   href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'
@@ -215,6 +215,50 @@ footer a:hover{color:var(--violet-dark); text-decoration:underline}
 .footer-base{border-top:1px solid var(--line); padding:18px 0 28px;
   color:var(--muted); font-size:.92rem; display:flex;
   flex-wrap:wrap; gap:8px 24px; justify-content:space-between}
+
+/* fit small screens: no sideways scroll, nothing clipped right */
+html,body{overflow-x:clip; max-width:100%}
+img,svg,video{max-width:100%; height:auto}
+.wrap{width:100%}
+.hero-grid>*,.grid>*,.ba>*,.skill-grid>*,.footer-grid>*,
+.header-in>*,.stats>*,.demo-row>*,.hero-actions>*{min-width:0}
+p,li,td,th,a,summary,.skill span,.findings li{
+  overflow-wrap:break-word}
+code{overflow-wrap:anywhere}
+pre{max-width:100%}
+.table-scroll{max-width:100%}
+.table-scroll table{min-width:560px}
+.stats{display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px 20px}
+.stats div{min-width:0}
+@media(min-width:640px){
+  .stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.brand{min-width:0}
+.brand span{min-width:0; overflow-wrap:break-word}
+.header-actions{flex:none}
+@media(max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  section{padding:48px 0 8px}
+  .hero{padding:36px 0 16px}
+  h1{font-size:clamp(1.9rem,9vw,2.4rem)}
+  h2{font-size:clamp(1.45rem,7vw,1.9rem)}
+  .lead{font-size:1.05rem}
+  .header-in{gap:10px; min-height:56px}
+  .brand{font-size:1rem; gap:9px}
+  .brand small{display:none}
+  .brand svg{width:32px; height:32px; flex:none}
+  .icon-btn{width:44px; height:44px}
+  .header-actions .btn.ghost{display:none}
+  .header-actions .btn{padding:8px 14px; min-height:44px;
+    font-size:.92rem; white-space:nowrap}
+  .hero h1 .strike{white-space:normal}
+  .hero-actions .btn{flex:1 1 100%}
+  .demo,.card{padding:18px}
+  .skill-tools input[type="search"]{flex:1 1 100%}
+  th,td{padding:12px 14px}
+  details{padding:14px 16px}
+}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .drawer,.scrim{transition:none}
@@ -245,7 +289,7 @@ footer a:hover{color:var(--violet-dark); text-decoration:underline}
         <small>check the draft before you publish</small></span>
     </a>
     <div class="header-actions">
-      <a class="btn ghost small" href="#skills">53 skills</a>
+      <a class="btn ghost small" href="#skills">54 skills</a>
       <a class="btn small"
         href="https://github.com/gwejhLabs/anti-aislop">GitHub</a>
     </div>
@@ -270,7 +314,7 @@ footer a:hover{color:var(--violet-dark); text-decoration:underline}
     <a href="#try">Try the checker <span>live demo</span></a>
     <a href="#features">What it does <span>6 rules</span></a>
     <a href="#examples">Before and after <span>5 pairs</span></a>
-    <a href="#skills">Skill library <span>53 skills</span></a>
+    <a href="#skills">Skill library <span>54 skills</span></a>
     <p class="group">Use it</p>
     <a href="#checker">The checker <span>what it flags</span></a>
     <a href="#install">Install <span>git clone</span></a>
@@ -299,7 +343,7 @@ footer a:hover{color:var(--violet-dark); text-decoration:underline}
         <a class="btn ghost" href="#install">Install the checker</a>
       </div>
       <div class="stats" aria-label="Project numbers">
-        <div><b>53</b><span>AI skills</span></div>
+        <div><b>54</b><span>AI skills</span></div>
         <div><b>6</b><span>kinds of finding</span></div>
         <div><b>0</b><span>dependencies</span></div>
         <div><b>1</b><span>Python file</span></div>
@@ -396,7 +440,7 @@ footer a:hover{color:var(--violet-dark); text-decoration:underline}
 <section id="skills">
 <div class="wrap">
   <p class="eyebrow">Skill library</p>
-  <h2>53 skills, each with a checklist</h2>
+  <h2>54 skills, each with a checklist</h2>
   <p class="lead">A skill here is a short working file: when to use it,
     what to gather first, the steps, a worked example, and a checklist
     to judge the result against. Search or filter, then open the file
@@ -406,7 +450,7 @@ footer a:hover{color:var(--violet-dark); text-decoration:underline}
       placeholder="Search skills, for example logo or dialogue"
       aria-label="Search skills">
     <button class="chip" type="button" data-filter="all"
-      aria-pressed="true">All 53</button>
+      aria-pressed="true">All 54</button>
     <button class="chip" type="button" data-filter="Generate and build"
       aria-pressed="false">Generate and build</button>
     <button class="chip" type="button" data-filter="Creative work"
@@ -506,6 +550,11 @@ footer a:hover{color:var(--violet-dark); text-decoration:underline}
       href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/branding/SKILL.md">
       <span class="cat">Creative work</span><b>Branding</b>
       <span>Name, voice, and mark that survive a small screen.</span></a>
+    <a class="skill" data-cat="Creative work" data-name="fact guard and slop score"
+      href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/fact-guard/SKILL.md">
+      <span class="cat">Creative work</span><b>Fact guard and slop score</b>
+      <span>Every number and qualifier survives the edit; missing facts
+      stay a visible gap, and each score point names its rule.</span></a>
     <a class="skill" data-cat="Creative work" data-name="humanizer"
       href="https://github.com/gwejhLabs/anti-aislop/blob/main/skills/humanizer/SKILL.md">
       <span class="cat">Creative work</span><b>Humanizer</b>
@@ -628,7 +677,7 @@ footer a:hover{color:var(--violet-dark); text-decoration:underline}
       <span>Synopsis with the ending, query without decoration.</span></a>
   </div>
   <div class="empty" id="skillEmpty" hidden>
-    No skill matches that search. Clear the search or pick "All 53".
+    No skill matches that search. Clear the search or pick "All 54".
   </div>
 </div>
 </section>
@@ -846,7 +895,7 @@ python3 tools/check.py README.md</code></pre>
       <li><a href="#examples">Before and after</a></li>
     </ul></div>
     <div><h3>Library</h3><ul>
-      <li><a href="#skills">53 skills</a></li>
+      <li><a href="#skills">54 skills</a></li>
       <li><a href="#docs">Documentation</a></li>
       <li><a href="https://github.com/gwejhLabs/anti-aislop/tree/main/templates">Templates</a></li>
       <li><a href="https://github.com/gwejhLabs/anti-aislop/tree/main/prompts">Prompts</a></li>
@@ -1092,7 +1141,7 @@ function applyFilter(){
     card.style.display=show?"":"none";
     if(show){shown++;}
   });
-  skillCount.textContent="Showing "+shown+" of 53 skills.";
+  skillCount.textContent="Showing "+shown+" of 54 skills.";
   skillEmpty.hidden=shown!==0;
 }
 search.addEventListener("input",applyFilter);

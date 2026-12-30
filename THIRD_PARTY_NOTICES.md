@@ -20,3 +20,5 @@ Sumber skill logo dan AI yang di-clone dan dipelajari, gagasan direkonstruksi or
 Skill kreatif direkonstruksi orisinal dari gagasan writing-skills, humanizer, marketingagentskills, agent-skills, anthropics/skills, dan awesome-agent-skills. Tidak ada teks atau kode sumber disalin; lisensi tiap proyek dicatat di docs/sources.md.
 
 Sumber tambahan yang di-clone dan dipelajari untuk skill desain, kreatif, dan pengelolaan berkas, gagasan direkonstruksi orisinal, tidak ada kode/teks disalin: Owl-Listener/designer-skills 42241ae MIT; emilkowalski/skills 3ee2f06 MIT; jakubkrehel/make-interfaces-feel-better 9aa32c0 MIT; nextlevelbuilder/ui-ux-pro-max-skill c5bf3c9 MIT; blader/humanizer 897c4c2 MIT; mulosbron/writing-skills 1bdc7cf tanpa berkas lisensi jelas, ide saja.
+
+Sumber tambahan yang di-clone dan dipelajari untuk penjaga fakta dan skor slop, gagasan direkonstruksi orisinal, tidak ada kode/teks disalin: farrashaykar/not-just-x 9c96772 MIT, Copyright (c) 2026 Farras Haykar.

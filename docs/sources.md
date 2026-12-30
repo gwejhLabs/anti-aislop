@@ -52,3 +52,9 @@ Pola dokumentasi bahasa mapan juga dipelajari dari repo publik Rust, Go, Zig, da
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Sistem desain dari jenis proyek: warna, tipografi, layout | MIT |
 | [blader/humanizer](https://github.com/blader/humanizer) | Pola tulisan AI: kontras panggung, triad paksa, klaim membengkak | MIT |
 | [mulosbron/writing-skills](https://github.com/mulosbron/writing-skills) | Story bible, kartu adegan, artikel, penerbitan | tanpa berkas lisensi jelas, hanya idenya dipelajari |
+
+## Sumber penjaga fakta dan skor slop
+
+| Proyek | Yang dipelajari | Lisensi |
+| --- | --- | --- |
+| [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) | Skor slop 0-100 tertelusur aturan, celah [fill in] bila fakta hilang, penjaga angka/pembatas/kewajiban, ceritakan ulang lawan perbaiki | MIT |

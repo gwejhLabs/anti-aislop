@@ -1,6 +1,6 @@
 # AI skill library
 
-53 skills for work where an AI draft tends to sound polished and say
+54 skills for work where an AI draft tends to sound polished and say
 nothing. Each skill is one folder with a SKILL.md: when to use it, what to
 gather first, the steps, a worked example, and a checklist.
 
@@ -47,6 +47,7 @@ The text is original to gwejhLabs. Sources studied are recorded in
 - [Dialogue](dialogue/SKILL.md)
 - [Copywriting](copywriting/SKILL.md)
 - [Branding](branding/SKILL.md)
+- [Fact guard and slop score](fact-guard/SKILL.md)
 - [Humanizer](humanizer/SKILL.md)
 - [Style and voice](style-voice/SKILL.md)
 - [Editing](editing/SKILL.md)
