@@ -1,30 +1,40 @@
-# Menulis deskripsi
+# Writing descriptions
 
-Deskripsi repo, paket, dan rilis dibaca orang yang sedang memutuskan. Mereka butuh fakta untuk memutuskan, bukan suasana.
+Repository, package, and release descriptions are read by people who are
+deciding. They need facts for the decision, not atmosphere.
 
-## Deskripsi repo satu baris
+## One-line repository description
 
-Rumusnya: benda + kerja + batas. Contoh: "Pemeriksa frasa generik untuk draf Markdown, menandai tanpa menulis ulang." Pembaca langsung tahu alat ini apa dan apa yang tidak dilakukannya.
+The formula: noun + verb + limit. Example: "A stock-phrase checker for
+Markdown drafts; it flags and never rewrites." The reader knows at once
+what the tool is and what it does not do.
 
-Hindari membuka dengan kata sifat. "Toolkit inovatif untuk..." menunda informasi ke kata keempat, dan kata sifatnya tidak bisa diverifikasi.
+Avoid opening with an adjective. An opening such as "An innovative toolkit
+for..." delays the information to the fourth word, and the adjective cannot
+be verified. (Indonesian example of the same fault: "Toolkit inovatif
+untuk...".)
 
-## Deskripsi paket
+## Package description
 
-Tulis dalam urutan ini: masalah yang diselesaikan, cara pakai terpendek, syarat jalan, batasan. Versi dan tanggal rilis membantu pembaca menilai apakah paket masih dirawat.
+Write in this order: the problem solved, the shortest way to use it, the
+requirements, the limits. Version and release date help the reader judge
+whether the package is still maintained.
 
-## Catatan rilis
+## Release notes
 
-Kelompokkan per akibat bagi pengguna, bukan per berkas yang diubah:
+Group by consequence for the user, not by file changed:
 
-- Baru: kemampuan yang sebelumnya tidak ada.
-- Berubah: perilaku lama yang sekarang berbeda, sebut cara migrasi bila perlu.
-- Diperbaiki: bug dengan gejala yang dikenali pengguna.
-- Diketahui belum beres: batasan yang masih ada, ditulis jujur.
+- New: a capability that did not exist before.
+- Changed: old behaviour that now differs; name the migration if one is needed.
+- Fixed: a bug with a symptom the user recognises.
+- Known unfinished: limits that remain, written honestly.
 
-"Berbagai perbaikan dan peningkatan" adalah kalimat kosong. Sebut perbaikannya atau hapus barisnya.
+"Various fixes and improvements" is an empty sentence. Name the fixes or
+delete the line. (Indonesian example: "Berbagai perbaikan dan peningkatan".)
 
-## Deskripsi untuk AI
+## Descriptions for AI
 
-Berkas yang dibaca agen AI (README, AGENTS.md, llms.txt) butuh istilah yang konsisten dan perintah yang persis.
-Satu konsep satu nama, perintah ditulis lengkap dengan argumennya, dan larangan ditulis sebagai larangan, bukan saran.
-Agen meniru pola yang ia baca; dokumen yang kabur menghasilkan pekerjaan yang kabur.
+Files read by AI agents (README, AGENTS.md, llms.txt) need consistent terms
+and exact commands. One concept, one name; commands written in full with
+their arguments; prohibitions written as prohibitions, not suggestions.
+An agent imitates the patterns it reads; a vague document produces vague work.

@@ -5,43 +5,46 @@ description: Official product skills: pick the vendor skill that matches the pro
 
 # Official Product Skills
 
-Dipakai saat tugas menyentuh produk tertentu, misalnya layanan cloud,
-iklan, analitik, atau identitas, dan vendornya menerbitkan skill agen
-resmi dalam format SKILL.md.
+Use when a task touches a specific product, such as a cloud service,
+advertising, analytics, or identity, and its vendor publishes official
+agent skills in SKILL.md format.
 
-## Bahan
-- Produk dan tugas persisnya: layanan apa, tindakan apa
-- Katalog skill resmi vendor, bila ada
-- Dokumentasi produk yang berlaku sekarang
+## Gather first
 
-## Langkah
-1. Cocokkan produk dulu, baru skill. Skill resmi berguna karena
-   ditulis pemilik produk: nama layanan, batas, dan alur yang benar.
-   Skill umum tidak menggantikan fakta produk.
-2. Pasang seperlunya. Pilih skill yang cocok dengan tugas, bukan
-   seluruh katalog. Katalog besar yang terpasang semua membuat agen
-   lambat memilih dan mudah salah ambil.
-3. Baca skill-nya sebelum bertindak. Ikuti urutan dan peringatan di
-   dalamnya, terutama soal izin, kuota, dan tindakan yang tidak bisa
-   dibatalkan.
-4. Verifikasi ke dokumentasi hidup. Skill bisa tertinggal dari
-   produknya. Nama API, batas, dan harga dicek ke dokumentasi resmi
-   sebelum dijanjikan ke pemilik.
-5. Catat versi dan sumber. Tulis skill apa yang dipakai dan kapan
-   dicek, supaya pembaruan berikutnya tahu apa yang harus ditinjau.
-6. Hormati lisensi per skill. Katalog resmi bisa berlisensi terbuka,
-   tetapi tiap skill tetap dibaca lisensinya sebelum disalin atau
-   diubah; atribusi dipertahankan.
+- The exact product and task: which service, which action
+- The vendor's official skill catalogue, if there is one
+- The product documentation that applies now
 
-## Contoh
-> Tugas: buat laporan biaya cloud bulan ini.
->
-> Skill resmi layanan penagihan dipilih dari katalog vendor, bukan
-> seluruh katalog. Langkah di skill diikuti, nama laporan dan batas
-> ekspor dicek ke dokumentasi, hasil disebut dengan sumber datanya.
+## Steps
+
+1. Match the product first, then the skill. An official skill helps
+   because the product's owner wrote it: the right service names, limits,
+   and flows. A general skill does not replace product facts.
+2. Install only what is needed. Choose the skill that matches the task,
+   not the whole catalogue. A large catalogue installed in full makes
+   the agent slow to choose and quick to pick wrong.
+3. Read the skill before acting. Follow its order and warnings,
+   especially about permissions, quotas, and irreversible actions.
+4. Verify against live documentation. A skill can lag behind its
+   product. API names, limits, and prices are checked against the
+   official documentation before they are promised to the owner.
+5. Record version and source. Write down which skill was used and when
+   it was checked, so the next update knows what to review.
+6. Respect per-skill licenses. An official catalogue may be openly
+   licensed, but each skill's license is still read before it is copied
+   or changed; attribution is kept.
+
+## Example
+
+> Task: make this month's cloud cost report.
+> The billing service's official skill is chosen from the vendor
+> catalogue, not the whole catalogue. The skill's steps are followed,
+> the report name and export limits are checked against the
+> documentation, and the result is stated with its data source.
 
 ## Checklist
-- Skill dipilih karena cocok dengan produk dan tugasnya.
-- Hanya skill yang perlu yang terpasang.
-- Fakta produk diverifikasi ke dokumentasi hidup.
-- Versi, sumber, dan lisensi skill dicatat.
+
+- The skill was chosen because it matches the product and the task.
+- Only the skills that are needed are installed.
+- Product facts were verified against live documentation.
+- The skill's version, source, and license are recorded.

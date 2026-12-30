@@ -3,26 +3,26 @@ name: style-voice
 description: Style and voice: a profile an editor can apply twice.
 ---
 
-# Gaya dan suara
+# Style and voice
 
-Dipakai untuk suara merek dan penulis.
+Use for a brand or author voice.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Kumpulkan contoh tulisan yang disukai, catat polanya.
-2. Tulis profil suara: kata dipakai, kata dilarang, ritme, sikap.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. Gather examples of writing that is liked, and record their patterns.
+2. Write the voice profile: words used, words forbidden, rhythm, stance.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk suara merek dan penulis, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for a brand or author voice, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Suara konsisten, bisa ditiru orang lain dari profilnya.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- The voice is consistent, and someone else can imitate it from the profile.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.

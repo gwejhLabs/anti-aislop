@@ -638,13 +638,13 @@ python3 tools/check.py README.md" data-i18n="copy">Copy commands</button></div>
 <pre><code>git clone https://github.com/gwejhLabs/anti-aislop.git
 cd anti-aislop
 python3 tools/check.py README.md</code></pre>
-      <p class="muted" data-i18n="inOut">On this repository's own README the output is <code>0 temuan di 1 berkas</code> with <code>--score</code> reporting 0/100. Point it at a folder to check every Markdown file inside, add <code>--json</code> for machine-readable output, or <code>--compare asli.md hasil.md</code> to catch numbers and qualifiers lost in an edit.</p>
+      <p class="muted" data-i18n="inOut">On this repository's own README the output is <code>0 temuan di 1 berkas</code> with <code>--score</code> reporting 0/100. Point it at a folder to check every Markdown file inside, add <code>--json</code> for machine-readable output, or <code>--compare before.md after.md</code> to catch numbers and qualifiers lost in an edit.</p>
     </div>
     <div>
       <div class="code-head"><span data-i18n="inEval">Run the evaluation corpus</span>
         <button class="copy" type="button" data-copy="python3 eval/run.py" data-i18n="copy2">Copy command</button></div>
 <pre><code>python3 eval/run.py</code></pre>
-      <p class="muted" data-i18n="inEvalBody">The corpus holds one sloppy text and one clean text. The run passes when the sloppy text is flagged (14 findings) and the clean text is not (0). It is a smoke test for the phrase lists, not a benchmark.</p>
+      <p class="muted" data-i18n="inEvalBody">The corpus holds one sloppy text and one clean text, both Indonesian examples kept as test data for the Indonesian phrase lists. The run passes when the sloppy text is flagged (14 findings) and the clean text is not (0). It is a smoke test for the phrase lists, not a benchmark.</p>
     </div>
   </div>
 </div>
@@ -666,13 +666,13 @@ python3 tools/check.py README.md</code></pre>
     <li><a href="https://github.com/gwejhLabs/anti-aislop/blob/main/docs/description.md" data-i18n="d4">Descriptions that say something</a>
       <span class="d" data-i18n="d4d">Repository and product descriptions with a noun, a verb, and a limit.</span></li>
     <li><a href="https://github.com/gwejhLabs/anti-aislop/blob/main/docs/voice.md" data-i18n="d5">Voice profiles</a>
-      <span class="d" data-i18n="d5d">Technical, casual, release, and web voices in <code>styles/</code>, ready to hand to a model.</span></li>
+      <span class="d" data-i18n="d5d">Technical, casual, release, and web voices (<code>styles/technical.md</code>, <code>casual.md</code>, <code>release.md</code>, <code>web.md</code>), ready to hand to a model.</span></li>
     <li><a href="https://github.com/gwejhLabs/anti-aislop/blob/main/docs/logo.md" data-i18n="d6">Logo skill</a>
       <span class="d" data-i18n="d6d">Monochrome first, one shape idea, tested at 16 pixels, with a simple R as the worked example.</span></li>
     <li><a href="https://github.com/gwejhLabs/anti-aislop/tree/main/templates" data-i18n="d7">Templates</a>
       <span class="d" data-i18n="d7d">README and landing-page starting points, example slot before the feature list.</span></li>
     <li><a href="https://github.com/gwejhLabs/anti-aislop/tree/main/prompts" data-i18n="d8">Prompts</a>
-      <span class="d" data-i18n="d8d">Writing and revising prompts that ask for material and limits before prose.</span></li>
+      <span class="d" data-i18n="d8d">Writing and revising prompts (<code>prompts/write.md</code>, <code>revise.md</code>) that ask for material and limits before prose.</span></li>
     <li><a href="https://github.com/gwejhLabs/anti-aislop/blob/main/examples/before-after.md" data-i18n="d9">Before and after examples</a>
       <span class="d" data-i18n="d9d">The five pairs above, with room to add your own.</span></li>
     <li><a href="https://github.com/gwejhLabs/anti-aislop/blob/main/docs/sources.md" data-i18n="d10">Sources studied</a>
@@ -820,17 +820,17 @@ inSide:"Python 3 satu-satunya syarat. Tidak ada paket yang dipasang dan tidak ad
 inClone:"Periksa draf dari terminalmu",copy:"Salin perintah",copy2:"Salin perintah",
 inOut:"Di README repo ini keluarannya <code>0 temuan di 1 berkas</code>, skor 0/100. Arahkan ke folder untuk memeriksa semua Markdown di dalamnya. <code>--json</code> untuk keluaran mesin; <code>--compare</code> menangkap angka yang hilang saat edit.",
 inEval:"Jalankan korpus evaluasi",
-inEvalBody:"Korpusnya berisi satu teks slop dan satu teks bersih. Jalan ini lulus bila teks slop ditandai (14 temuan) dan teks bersih tidak (0). Ini tes asap untuk daftar frasa, bukan benchmark.",
+inEvalBody:"Korpusnya berisi satu teks slop dan satu teks bersih, dua-duanya contoh bahasa Indonesia sebagai data uji daftar frasa Indonesia. Jalan ini lulus bila teks slop ditandai (14 temuan) dan teks bersih tidak (0). Ini tes asap untuk daftar frasa, bukan benchmark.",
 docH:"Panduan, template, prompt",
 docSide:"Sisa laci meja ini. Tiap berkas berdiri sendiri; mulai dari panduan atau checklist.",
 d1:"Panduan",d1d:"Markdown, halaman web, deskripsi, komentar kode, prompt, dan evaluasi, dalam satu berkas.",
 d2:"Sebelum terbit: checklist",d2d:"Kotak yang dicentang sebelum draf naik publik, termasuk membacanya keras-keras sekali.",
 d3:"Menulis halaman web",d3d:"Yang dijawab halaman proyek lebih dulu, dan utang label tombol ke pembaca.",
 d4:"Deskripsi yang mengatakan sesuatu",d4d:"Deskripsi repo dan produk dengan kata benda, kata kerja, dan batas.",
-d5:"Profil suara",d5d:"Suara teknis, santai, rilis, dan web di <code>styles/</code>, siap diberikan ke model.",
+d5:"Profil suara",d5d:"Suara teknis, santai, rilis, dan web (<code>styles/technical.md</code>, <code>casual.md</code>, <code>release.md</code>, <code>web.md</code>), siap diberikan ke model.",
 d6:"Skill logo",d6d:"Monokrom dulu, satu ide bentuk, diuji di 16 piksel, dengan R sederhana sebagai contoh.",
 d7:"Template",d7d:"Titik awal README dan halaman muka, slot contoh sebelum daftar fitur.",
-d8:"Prompt",d8d:"Prompt menulis dan merevisi yang meminta bahan dan batas sebelum prosa.",
+d8:"Prompt",d8d:"Prompt menulis dan merevisi (<code>prompts/write.md</code>, <code>revise.md</code>) yang meminta bahan dan batas sebelum prosa.",
 d9:"Contoh sebelum dan sesudah",d9d:"Lima pasangan di atas, dengan ruang untuk menambah milikmu.",
 d10:"Sumber yang dipelajari",d10d:"Proyek yang dibaca saat membangun ini, beserta lisensinya. Idenya dibangun ulang; teksnya tidak disalin.",
 licSide:"Status, disebut apa adanya, di tempat yang sama dengan lisensinya.",

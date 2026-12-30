@@ -1,31 +1,34 @@
-# Sebelum dan sesudah
+# Before and after
 
-## Klaim kosong
+The pairs below are Indonesian examples, kept in Indonesian on purpose:
+they show the checker and the rules working on Indonesian drafts.
 
-Sebelum: "Solusi inovatif dan mutakhir untuk kebutuhan pemrograman modern Anda."
+## Empty claim
 
-Sesudah: "Compiler bahasa Gwejh Code. Program hasil build satu executable statis, tanpa runtime terpisah."
+Before: "Solusi inovatif dan mutakhir untuk kebutuhan pemrograman modern Anda."
 
-## Angka tanpa konteks
+After: "Compiler bahasa Gwejh Code. Program hasil build satu executable statis, tanpa runtime terpisah."
 
-Sebelum: "Performa meningkat secara signifikan."
+## Number without context
 
-Sesudah: "Build program whatGw turun dari 5.669 ms menjadi 263 ms pada VPS yang sama, median tiga kali jalan."
+Before: "Performa meningkat secara signifikan."
 
-## Batasan disembunyikan
+After: "Build program whatGw turun dari 5.669 ms menjadi 263 ms pada VPS yang sama, median tiga kali jalan."
 
-Sebelum: "Mendukung berbagai platform."
+## Hidden limits
 
-Sesudah: "Linux x86-64 dan ARM64. Windows dan macOS belum diuji."
+Before: "Mendukung berbagai platform."
 
-## Tombol web
+After: "Linux x86-64 dan ARM64. Windows dan macOS belum diuji."
 
-Sebelum: "Mulai perjalanan Anda sekarang."
+## Web button
 
-Sesudah: "Unduh versi 1.3.1."
+Before: "Mulai perjalanan Anda sekarang."
 
-## Komentar kode
+After: "Unduh versi 1.3.1."
 
-Sebelum: `// fungsi untuk memproses data`
+## Code comment
 
-Sesudah: `// urutkan sebelum disimpan, pembaca mengandalkan urutan ini`
+Before: `// fungsi untuk memproses data`
+
+After: `// urutkan sebelum disimpan, pembaca mengandalkan urutan ini`

@@ -3,26 +3,26 @@ name: research-creative
 description: Creative research: sources gathered before opinions harden.
 ---
 
-# Riset kreatif
+# Creative research
 
-Dipakai untuk referensi sebelum berkarya.
+Use for references before making work.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Kumpulkan contoh terbaik dan terburuk di bidangnya.
-2. Catat kenapa yang baik bekerja, bukan meniru permukaannya.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. Gather the strongest and weakest examples in the field.
+2. Record why the good ones work; do not imitate their surface.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk referensi sebelum berkarya, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for references before making work, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Referensi tercatat, hasil akhir orisinal, lisensi dihormati.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- References are recorded, the final result is original, licenses are respected.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.

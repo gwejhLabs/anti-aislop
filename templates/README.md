@@ -1,21 +1,21 @@
-# Nama proyek
+# Project name
 
-Satu kalimat: benda ini apa, untuk siapa, hasil akhirnya apa.
+One sentence: what this thing is, who it is for, what the end result is.
 
-## Pakai
+## Use
 
 ```sh
-perintah yang benar-benar jalan
+a command that actually runs
 ```
 
-## Contoh
+## Example
 
-Contoh terkecil yang menunjukkan gunanya, dengan hasil yang diharapkan.
+The smallest example that shows what it is for, with the expected result.
 
-## Batasan
+## Limits
 
-Platform, versi, dan hal yang belum diuji, ditulis apa adanya.
+Platforms, versions, and anything untested, stated as they are.
 
-## Lisensi
+## License
 
-Sebut lisensinya dan tautkan berkasnya.
+Name the license and link its file.

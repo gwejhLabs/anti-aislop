@@ -1,36 +1,53 @@
-# Skill logo
+# Logo skill
 
-Logo yang bagus tetap terbaca sebagai favicon 16 piksel, dicetak satu warna, dan dilihat sekilas. Kalau bentuknya hanya bagus sebagai gambar besar penuh gradasi, itu ilustrasi, bukan logo.
+A good logo stays readable as a 16-pixel favicon, printed in one colour,
+and seen at a glance. If the shape only works as a large image full of
+gradient, it is an illustration, not a logo.
 
-## Urutan kerja
+## Working order
 
-1. **Brief satu kalimat.** Nama persis, bidang, dan tempat tersulit logo dipakai: tab browser, foto profil, papan nama, atau bordir.
-2. **Satu ide bentuk.** Huruf pertama, benda dari nama, atau ruang negatif di antara dua bentuk. Satu ide, bukan tiga simbol ditumpuk.
-3. **Monokrom dulu.** Gambar hitam di atas putih. Bentuk yang butuh warna untuk dimengerti akan gagal di stempel, fotokopi, dan mode gelap.
-4. **Geometri bersih.** Garis lurus, lengkung dari lingkaran, ketebalan konsisten. Hindari detail lebih kecil dari seperduabelas lebar tanda.
-5. **Uji kecil.** Render 16, 32, dan 64 piksel. Yang hilang di 16 piksel memang tidak ada.
-6. **Warna sesudah bentuk.** Satu warna utama, satu pendamping bila perlu. Periksa kontras di latar terang dan gelap, dan simulasi buta warna.
-7. **Tipografi terpisah.** Wordmark memakai font berlisensi jelas; huruf di tanda digambar sebagai vektor, bukan teks hidup.
-8. **Varian.** Penuh warna, satu warna, terbalik untuk latar gelap, tanda saja, dan lockup horizontal.
-9. **Ekspor.** Master SVG, PNG transparan beberapa ukuran, favicon, dan ikon aplikasi. Nama berkas menyebut varian dan ukuran.
+1. **One-sentence brief.** The exact name, the field, and the hardest place
+   the logo will be used: browser tab, profile photo, signboard, or embroidery.
+2. **One shape idea.** The first letter, an object from the name, or the
+   negative space between two shapes. One idea, not three symbols stacked.
+3. **Monochrome first.** Draw black on white. A shape that needs colour to
+   be understood fails on a stamp, a photocopy, and in dark mode.
+4. **Clean geometry.** Straight lines, curves from circles, consistent
+   thickness. Avoid detail smaller than one twelfth of the mark's width.
+5. **Small test.** Render at 16, 32, and 64 pixels. What disappears at
+   16 pixels was never there.
+6. **Colour after shape.** One main colour, one companion if needed. Check
+   contrast on light and dark backgrounds, and simulate colour blindness.
+7. **Typography separate.** The wordmark uses a clearly licensed font;
+   letters in the mark are drawn as vectors, not live text.
+8. **Variants.** Full colour, one colour, reversed for dark backgrounds,
+   mark only, and a horizontal lockup.
+9. **Export.** An SVG master, transparent PNGs at several sizes, a favicon,
+   and app icons. File names state the variant and size.
 
-## Contoh: R simple
+## Example: a simple R
 
-Tanda huruf R ungu polos di latar gelap, satu bentuk geometris tanpa sirkuit dan tanpa gradasi. Berkasnya di [examples/logo-r.svg](../examples/logo-r.svg).
-Ia lulus uji kecil karena siluetnya satu huruf tebal.
-Versi sirkuit dan gradasi cyan terlihat ramai dan gagal sebagai foto profil kecil.
+A plain purple letter R on a dark background, one geometric shape with no
+circuit traces and no gradient. The file is
+[examples/logo-r.svg](../examples/logo-r.svg).
+It passes the small test because its silhouette is one thick letter.
+Circuit and cyan-gradient versions look busy and fail as a small profile photo.
 
-## Prompt logo
+## Logo prompt
 
-Lihat [prompts/logo.md](../prompts/logo.md). Intinya: minta bentuk vektor sederhana satu warna dulu, larang gradasi, bayangan, mockup, dan teks kecil. Gambar hasil generate adalah sketsa; master akhir digambar ulang sebagai vektor bersih.
+See [prompts/logo.md](../prompts/logo.md). In short: ask for a simple
+one-colour vector shape first; forbid gradients, shadows, mockups, and
+small text. A generated image is a sketch; the final master is redrawn as
+clean vectors.
 
-## Checklist anti AI-slop visual
+## Visual anti AI-slop checklist
 
-- [ ] Terbaca di 16 piksel.
-- [ ] Masuk akal dalam hitam-putih.
-- [ ] Satu ide bentuk, bisa dijelaskan dalam satu kalimat.
-- [ ] Tidak memakai trop generik: daun di huruf, sirkuit di mana-mana, gradasi ungu-biru tanpa alasan, perisai, bola dunia.
-- [ ] Tidak mirip merek terkenal di bidang yang sama.
-- [ ] Ruang kosong di sekeliling tanda ditetapkan, ukuran minimum ditulis.
-- [ ] Font dan warna berlisensi jelas, nilai warna dicatat.
-- [ ] Master SVG ada; PNG hanya turunan.
+- [ ] Readable at 16 pixels.
+- [ ] Makes sense in black and white.
+- [ ] One shape idea, explainable in one sentence.
+- [ ] No generic tropes: a leaf in a letter, circuits everywhere, an
+      unreasoned purple-blue gradient, a shield, a globe.
+- [ ] Does not resemble a well-known brand in the same field.
+- [ ] Clear space around the mark is set, and a minimum size is written down.
+- [ ] Font and colours are clearly licensed, and colour values are recorded.
+- [ ] An SVG master exists; PNGs are only derivatives.

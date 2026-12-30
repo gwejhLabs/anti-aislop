@@ -3,26 +3,26 @@ name: social-content
 description: Social content: one post, one point, written for its feed.
 ---
 
-# Konten sosial
+# Social content
 
-Dipakai untuk posting, caption, seri konten.
+Use for posts, captions, and content series.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Hook tiga detik pertama: pertanyaan atau hasil.
-2. Satu ide per posting, bukti visual, ajakan ringan.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. A hook in the first three seconds: a question or a result.
+2. One idea per post, visual proof, a light call to action.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk posting, caption, seri konten, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for posts, captions, and content series, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Berhenti scroll karena isi, bukan clickbait kosong.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- The scroll stops because of the content, not empty clickbait.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.

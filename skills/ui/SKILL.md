@@ -3,30 +3,30 @@ name: ui
 description: UI design with empty, filled, and error states shown, never hidden.
 ---
 
-# Desain UI
+# UI design
 
-## Kumpulkan dulu
+## Gather first
 
-tugas pengguna, keadaan kosong/isi/error. Tanpa bahan itu hasil generate hanya tebakan yang terlihat rapi.
+The user task, and empty/filled/error states. Without that material, generated output is only a tidy-looking guess.
 
-## Langkah
+## Steps
 
-1. Tulis hasil akhir dalam satu kalimat yang bisa diuji.
-2. Buat versi paling sederhana dulu: keadaan sistem selalu terlihat, tombol cukup besar, label jujur untuk fallback, jangan sembunyikan error.
-3. Periksa hasil terhadap checklist di bawah, bukan terhadap rasa.
-4. Ubah satu hal per putaran supaya sebab perbaikan jelas.
-5. Simpan bahan, prompt, dan hasil akhir bersama supaya bisa diulang.
+1. Write the end result in one testable sentence.
+2. Build the simplest version first: system state always visible, buttons large enough, honest labels for fallbacks, never hide an error.
+3. Check the result against the checklist below, not against a feeling.
+4. Change one thing per round so the cause of each fix stays clear.
+5. Keep the material, the prompt, and the final result together so the work can be repeated.
 
-## Contoh
+## Example
 
-Brief: "tugas pengguna, keadaan kosong/isi/error".
-Hasil yang diterima: memenuhi kalimat hasil akhir, lulus checklist, dan batasnya disebut apa adanya.
-Hasil yang ditolak: terlihat bagus tetapi gagal satu butir checklist.
+Brief: "the user task, and empty/filled/error states".
+Accepted result: meets the end-result sentence, passes the checklist, and states its limits as they are.
+Rejected result: looks good but fails one checklist item.
 
-## Checklist anti AI-slop
+## Anti AI-slop checklist
 
-- [ ] Satu ide utama, bukan lima ide bertumpuk.
-- [ ] Detail konkret yang bisa diverifikasi, bukan hiasan generik.
-- [ ] Tidak meniru karya, merek, atau orang yang masih dilindungi tanpa izin.
-- [ ] Keadaan gagal dan batas disebut jujur.
-- [ ] Diuji di tempat tersulitnya, bukan hanya tampilan terbaik.
+- [ ] One main idea, not five ideas stacked.
+- [ ] Concrete detail that can be verified, not generic decoration.
+- [ ] Does not imitate a protected work, brand, or person without permission.
+- [ ] Failure states and limits are stated honestly.
+- [ ] Tested in its hardest place, beyond its best-looking view.

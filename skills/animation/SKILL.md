@@ -3,26 +3,26 @@ name: animation
 description: Animation: timing and spacing before frame count.
 ---
 
-# Animasi
+# Animation
 
-Dipakai untuk animasi 2D/3D dan gerak UI.
+Use for 2D/3D animation and UI motion.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Pose kunci dulu, gerak mengikuti.
-2. Antisipasi, tindak lanjut, jeda. Konsistensi tokoh dijaga model sheet.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. Key poses first; the motion follows.
+2. Anticipation, follow-through, pauses. Character consistency is kept by a model sheet.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk animasi 2D/3D dan gerak UI, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for 2D/3D animation and UI motion, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Gerak terbaca, tidak melayang, tokoh tidak berubah bentuk.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- Motion reads clearly, nothing floats, the character does not change shape.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.

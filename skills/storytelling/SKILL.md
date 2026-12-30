@@ -5,24 +5,24 @@ description: Storytelling: a character who wants something and pays for it.
 
 # Storytelling
 
-Dipakai untuk cerita produk, presentasi, video.
+Use for product stories, presentations, and video.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Mulai dari ketegangan: siapa ingin apa, apa yang menghalangi.
-2. Susun sebab-akibat, bukan daftar kejadian. Tutup dengan perubahan yang terlihat.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. Start from tension: who wants what, and what blocks it.
+2. Build cause and effect, not a list of events. Close with a visible change.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk cerita produk, presentasi, video, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for product stories, presentations, and video, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Ada taruhan, ada perubahan, tidak ada adegan tanpa fungsi.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- There are stakes, there is change, and no scene lacks a function.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.

@@ -3,26 +3,26 @@ name: poetry
 description: Poetry: image and rhythm before rhyme scheme.
 ---
 
-# Puisi
+# Poetry
 
-Dipakai untuk puisi dan lirik.
+Use for poetry and lyrics.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Satu citra kuat lebih baik dari sepuluh kata sifat.
-2. Irama dari pengulangan bunyi dan jeda, bukan rima paksa.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. One strong image beats ten adjectives.
+2. Rhythm from repeated sound and pauses, not forced rhyme.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk puisi dan lirik, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for poetry and lyrics, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Citra konkret, bunyi enak dibaca keras, tidak klise.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- Concrete images, sound that reads well aloud, no cliches.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.

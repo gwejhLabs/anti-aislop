@@ -1,29 +1,29 @@
-# Template teks halaman utama
+# Landing-page copy template
 
-## Kepala
+## Header
 
-[Nama produk]
-[Satu kalimat kerja: benda, hasil, angka yang bisa dicek.]
-[Tombol: Unduh untuk ...] [Tombol: Baca panduan]
+[Product name]
+[One working sentence: noun, result, a checkable number.]
+[Button: Download for ...] [Button: Read the guide]
 
-## Bukti
+## Evidence
 
-[Contoh kode atau tangkapan layar asli, dengan keluaran nyatanya.]
+[A code example or a real screenshot, with its real output.]
 
-## Kemampuan
+## Capabilities
 
-- [Kemampuan] — [akibat konkret, angka bila ada.]
-- [Kemampuan] — [akibat konkret.]
-- [Kemampuan] — [akibat konkret.]
+- [Capability] — [concrete consequence, a number if there is one.]
+- [Capability] — [concrete consequence.]
+- [Capability] — [concrete consequence.]
 
-## Pasang
+## Install
 
-[Satu perintah yang teruji.]
+[One tested command.]
 
-## Batasan
+## Limits
 
-[Platform yang belum didukung. Fitur yang belum ada. Ditulis apa adanya.]
+[Unsupported platforms. Features that do not exist yet. Stated as they are.]
 
-## Lisensi
+## License
 
-[Lisensi] · [tautan repo]
+[License] · [repository link]

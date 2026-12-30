@@ -5,24 +5,24 @@ description: Worldbuilding: rules the world keeps even when nobody is watching.
 
 # Worldbuilding
 
-Dipakai untuk dunia fiksi, game, seri.
+Use for fictional worlds, games, and series.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Satu aturan dunia yang mengubah hidup harian tokoh.
-2. Turunkan aturan ke makanan, kerja, bahasa, dan konflik.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. One world rule that changes the characters' daily life.
+2. Derive the rule into food, work, language, and conflict.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk dunia fiksi, game, seri, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for fictional worlds, games, and series, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Aturan konsisten, detail melayani cerita, bukan pamer.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- Rules stay consistent, and detail serves the story, not showing off.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.

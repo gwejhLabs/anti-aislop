@@ -3,26 +3,26 @@ name: presentation
 description: Presentations: one claim per slide, evidence under it.
 ---
 
-# Presentasi
+# Presentations
 
-Dipakai untuk slide dan pitch.
+Use for slides and pitches.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Satu kalimat yang harus diingat audiens.
-2. Satu ide per slide, gambar membuktikan, teks seminimal mungkin.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. One sentence the audience must remember.
+2. One idea per slide, the image proves it, as little text as possible.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk slide dan pitch, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for slides and pitches, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Slide terbaca dari jauh, alur sebab-akibat.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- Slides read from far away, and the flow is cause and effect.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.

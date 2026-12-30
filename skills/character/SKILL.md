@@ -3,26 +3,26 @@ name: character
 description: Character shown through choices, not a list of adjectives.
 ---
 
-# Karakter
+# Character
 
-Dipakai untuk tokoh fiksi dan maskot.
+Use for fictional characters and mascots.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Sifat melekat, keinginan, luka, kebiasaan khas.
-2. Uji tokoh dalam pilihan sulit; sifat terlihat dari keputusan.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. A fixed trait, a want, a wound, a characteristic habit.
+2. Test the character in a hard choice; the trait shows in the decision.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk tokoh fiksi dan maskot, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for fictional characters and mascots, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Tokoh bisa dikenali tanpa nama, konsisten antar adegan.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- The character is recognisable without a name, and consistent between scenes.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.

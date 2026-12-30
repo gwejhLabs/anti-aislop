@@ -5,49 +5,51 @@ description: Design floor and themes: a hard quality floor that never ships brok
 
 # Design Floor and Themes
 
-Dipakai saat membangun halaman yang harus terasa dibuat manusia:
-selera visual dijaga aturan, bukan diserahkan ke bawaan model.
+Use when building a page that has to feel human-made: visual taste is kept
+by rules, not handed over to model defaults.
 
-## Bahan
-- Tugas pengunjung: apa yang datang untuk dilakukan di halaman ini
-- Produk atau isi nyata yang ditampilkan, bukan contoh karangan
-- Tema yang dipilih: bahan visual yang konsisten
+## Gather first
 
-## Langkah
-1. Tetapkan lantai kerasnya. Kontras terbaca, fokus keyboard
-   terlihat, gerak berkurang dihormati, fakta tidak dikarang,
-   tata letak ponsel tidak rusak. Lantai ini tidak pernah dilanggar
-   demi gaya.
-2. Pisahkan aturan jadi tiga tingkat. Lantai tidak boleh lewat.
-   Refleks adalah bawaan model yang boleh dilanggar dengan alasan
-   yang dicatat. Sentuhan akhir adalah detail kerajinan yang tidak
-   memblokir rilis.
-3. Tema adalah bahan, bukan warna. Satu tema memuat kertas atau
-   permukaan, huruf, warna, komponen, dan teksturnya sendiri.
-   Tawarkan beberapa tema yang berbeda nyata, lalu bangun halaman
-   di dalam tema terpilih, bukan mencampur semuanya.
-4. Bangun dari tugasnya. Halaman pemesanan memesan, toko menjual,
-   buletin berlangganan. Tindakan utama duduk di tempat yang
-   diharapkan kategori itu, dan halaman berakhir padanya.
-5. Pakai produk nyata. Tangkapan layar, foto, dan angka berasal dari
-   produk pemilik, diberi kredit bila dari sumber terbuka. Bingkai
-   kosong dan foto stok tanpa hubungan adalah tanda generik.
-6. Audit sebelum rilis. Periksa tanda mesin: label di atas tiap
-   judul, satu kata berwarna di judul, hero yang meleset dari
-   layar, formulir terima kasih tanpa kiriman. Peninjau dengan
-   konteks segar memberi kata terakhir.
-7. Rancang ulang tanpa merusak. Desain ulang mempertahankan isi dan
-   kabel yang sudah jalan; audit hanya melaporkan, tidak mengubah.
+- The visitor's task: what they came to do on this page
+- The real product or content being shown, not an invented example
+- The chosen theme: a consistent set of visual materials
 
-## Contoh
-> Halaman toko kecil: lantai keras lolos di ponsel, tema kertas
-> hangat dipilih dari tiga tawaran, tombol beli duduk di tempat
-> pembeli mencarinya, foto produk asli dengan kredit, audit
-> menemukan label dekoratif lalu dibuang sebelum rilis.
+## Steps
+
+1. Set the hard floor. Readable contrast, visible keyboard focus,
+   reduced motion respected, facts never invented, the phone layout never
+   broken. This floor is never violated for style.
+2. Split rules into three tiers. The floor may not be crossed. Reflexes
+   are model defaults that may be broken for a recorded reason. Finishing
+   touches are craft details that do not block a release.
+3. A theme is material, not a colour. One theme carries its own paper or
+   surface, type, colours, components, and texture. Offer several
+   genuinely different themes, then build the page inside the chosen
+   theme instead of mixing them all.
+4. Build from the task. An ordering page orders, a shop sells, a
+   newsletter subscribes. The main action sits where that category leads
+   people to expect it, and the page ends on it.
+5. Use the real product. Screenshots, photos, and numbers come from the
+   owner's product, credited when they come from an open source. Empty
+   frames and unrelated stock photos are generic tells.
+6. Audit before release. Check for machine tells: a label above every
+   heading, one coloured word in the heading, a hero that misses the
+   screen, a thank-you form with no submission behind it. A reviewer with
+   fresh context has the last word.
+7. Redesign without breaking. A redesign keeps the content and the wiring
+   that already work; an audit only reports, it does not change.
+
+## Example
+
+> A small shop page: the hard floor passes on a phone, a warm paper theme
+> is chosen from three offers, the buy button sits where buyers look for
+> it, real product photos carry credit, and the audit finds a decorative
+> label and removes it before release.
 
 ## Checklist
-- Lantai keras: kontras, fokus, gerak, fakta, ponsel.
-- Aturan bertingkat: lantai, refleks beralasan, sentuhan akhir.
-- Satu tema utuh, dibangun dari tugas pengunjung.
-- Produk dan foto nyata, berkredit bila perlu.
-- Audit tanda generik sebelum rilis, peninjau segar terakhir.
+
+- Hard floor: contrast, focus, motion, facts, phone.
+- Tiered rules: floor, reasoned reflexes, finishing touches.
+- One whole theme, built from the visitor's task.
+- Real product and photos, credited when needed.
+- A generic-tell audit before release, a fresh reviewer last.

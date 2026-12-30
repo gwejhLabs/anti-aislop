@@ -5,51 +5,54 @@ description: Editorial charts, decks, and one-page reports: one visual grammar, 
 
 # Editorial Charts
 
-Dipakai saat data mentah harus jadi chart yang rapi, slide deck, atau
-laporan satu halaman. Gagasan direkonstruksi orisinal; paket sumber
-berlisensi nonkomersial dan pack penuhnya berbayar, jadi tidak ada
-templat, kode, atau asetnya yang dipakai di sini.
+Use when raw data has to become a tidy chart, a slide deck, or a one-page
+report. The ideas were reconstructed originally; the source package is
+noncommercially licensed and its full pack is paid, so none of its
+templates, code, or assets are used here.
 
-## Bahan
-- Data dengan satuan asli dan sumbernya, bukan angka lepas
-- Keputusan yang harus diambil pembaca dari gambar ini
-- Mode keluaran: chart saja, deck, atau laporan satu halaman
+## Gather first
 
-## Langkah
-1. Pilih mode dari permintaan, bukan dari selera. Chart adalah
-   bawaan. Deck hanya bila diminta presentasi; laporan hanya bila
-   diminta ringkasan satu halaman. Mode yang salah membuat data
-   bagus terasa berat.
-2. Satu tata bahasa visual per keluaran. Jenis huruf, garis, warna,
-   dan jarak yang sama di semua gambar. Satu sistem warna saja;
-   warna merek pemilik boleh jadi sistem itu bila diberikan.
-3. Satuan asli tetap terlihat. Sumbu, label, dan catatan pinggir
-   menyebut satuan dan sumber. Angka yang diagregasi disebut
-   agregatnya, supaya pembaca tahu apa yang diringkas.
-4. Pilih bentuk dari pertanyaan. Perbandingan cepat butuh urutan
-   dan angka besar yang terbaca sekilas. Cerita data butuh rincian
-   per catatan dan ruang napas. Data sederhana cukup bentuk yang
-   sudah dikenal pembaca: batang, garis, cincin.
-5. Judul menyatakan temuan, bukan topik. "Penjualan naik" adalah
-   topik; "Penjualan naik 18% sesudah harga turun" adalah temuan
-   yang bisa dicek ke gambar.
-6. Margin ikut berargumen. Catatan sumber, definisi, dan pengecualian
-   ditaruh dekat gambarnya, bukan di kaki halaman yang tidak dibaca.
-7. Deck dan laporan mewarisi chart-nya. Slide memakai chart yang
-   sama, bukan menggambar ulang dengan gaya lain. Laporan satu
-   halaman memuat temuan, bukti, dan langkah berikut dalam urutan itu.
+- Data with its real units and its source, not loose numbers
+- The decision the reader has to take from this picture
+- Output mode: chart only, deck, or one-page report
 
-## Contoh
-> Data: penjualan 12 bulan, satuan juta rupiah, sumber kasir.
->
-> Chart: garis per bulan, titik tertinggi diberi label nilai dan
-> bulan, catatan pinggir menyebut bulan promo. Judul menyebut
-> temuan dan besarnya, bukan "Grafik Penjualan".
+## Steps
+
+1. Choose the mode from the request, not from taste. A chart is the
+   default. A deck only when a presentation was asked for; a report only
+   when a one-page summary was asked for. The wrong mode makes good data
+   feel heavy.
+2. One visual grammar per output. The same typeface, lines, colours, and
+   spacing in every picture. One colour system only; the owner's brand
+   colour may be that system when it is given.
+3. Real units stay visible. Axes, labels, and margin notes name the unit
+   and the source. An aggregated number names its aggregate, so the
+   reader knows what was summarised.
+4. Choose the form from the question. A quick comparison needs order and
+   a large number readable at a glance. A data story needs detail per
+   record and room to breathe. Simple data needs only a form the reader
+   already knows: bars, lines, a ring.
+5. The title states the finding, not the topic. "Sales rose" is a topic;
+   "Sales rose 18% after the price fell" is a finding that can be checked
+   against the picture.
+6. The margin argues too. Source notes, definitions, and exceptions sit
+   near their picture, not in a page footer nobody reads.
+7. Decks and reports inherit the chart. Slides use the same chart instead
+   of redrawing it in another style. A one-page report holds the finding,
+   the evidence, and the next step, in that order.
+
+## Example
+
+> Data: 12 months of sales, unit millions of rupiah, source the till.
+> Chart: a line per month, the highest point labelled with its value and
+> month, a margin note naming the promo month. The title names the
+> finding and its size, not "Sales Chart".
 
 ## Checklist
-- Mode sesuai permintaan: chart, deck, atau laporan.
-- Satu sistem warna dan huruf di seluruh keluaran.
-- Satuan asli dan sumber terlihat di dekat gambar.
-- Judul adalah temuan yang bisa dicek, bukan topik.
-- Tidak memakai templat atau aset berlisensi nonkomersial untuk
-  kerja komersial; pack berbayar dibeli dari pemiliknya bila perlu.
+
+- The mode matches the request: chart, deck, or report.
+- One colour and type system across the whole output.
+- Real units and the source are visible near the picture.
+- The title is a finding that can be checked, not a topic.
+- No noncommercially licensed templates or assets are used for
+  commercial work; a paid pack is bought from its owner when needed.

@@ -1,13 +1,15 @@
-# Prompt logo
+# Logo prompt
 
 ```text
-Buat tanda logo vektor sederhana untuk [nama], bidang [bidang].
-Satu ide bentuk: [huruf pertama / benda / ruang negatif].
-Satu warna datar [warna] di latar polos [terang/gelap].
-Bentuk geometris tebal, terbaca pada ukuran 16 piksel.
-Tanpa gradasi, tanpa bayangan, tanpa sirkuit, tanpa mockup,
-tanpa teks kecil, tanpa detail halus.
-Tampilkan tanda saja, di tengah, ruang kosong lega di sekelilingnya.
+Make a simple vector logo mark for [name], in the field of [field].
+One shape idea: [first letter / object / negative space].
+One flat colour, [colour], on a plain [light/dark] background.
+Thick geometric shapes, readable at 16 pixels.
+No gradient, no shadow, no circuit traces, no mockup,
+no small text, no fine detail.
+Show the mark only, centred, with generous clear space around it.
 ```
 
-Minta tiga arah berbeda, pilih satu, lalu perhalus satu perubahan per putaran. Hasil gambar adalah sketsa; gambar ulang sebagai SVG bersih sebelum dipakai.
+Ask for three different directions, pick one, then refine it one change
+per round. A generated image is a sketch; redraw it as clean SVG vectors
+before use.

@@ -5,24 +5,24 @@ description: Humanizer: stock phrases out, concrete nouns and numbers in.
 
 # Humanizer
 
-Dipakai untuk menghilangkan jejak tulisan AI.
+Use for removing the traces of AI writing.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Tandai pola: frasa generik, ritme seragam, klaim tanpa bukti.
-2. Ganti abstraksi dengan benda, angka, dan pengalaman spesifik. Variasikan panjang kalimat.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. Mark the patterns: stock phrases, uniform rhythm, claims without evidence.
+2. Replace abstractions with objects, numbers, and specific experience. Vary sentence length.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk menghilangkan jejak tulisan AI, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for removing the traces of AI writing, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Tidak ada frasa generik, ritme hidup, fakta tidak hilang.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- No stock phrases, the rhythm is alive, no facts are lost.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.

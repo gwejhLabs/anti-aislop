@@ -3,26 +3,26 @@ name: game-design
 description: Game design: a loop a player repeats because it pushes back.
 ---
 
-# Desain game
+# Game design
 
-Dipakai untuk game dan level.
+Use for games and levels.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Satu mekanik inti yang seru dalam 30 detik.
-2. Uji, ukur, ubah satu hal. Kesulitan naik bertahap.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. One core mechanic that is fun within 30 seconds.
+2. Test, measure, change one thing. Difficulty rises in steps.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk game dan level, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for games and levels, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Pemain paham tanpa tutorial panjang, kalah terasa adil.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- The player understands without a long tutorial, and losing feels fair.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.

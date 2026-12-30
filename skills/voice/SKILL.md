@@ -3,30 +3,30 @@ name: voice
 description: Voice generation with script punctuation and pacing a narrator can breathe through.
 ---
 
-# Generate suara
+# Voice generation
 
-## Kumpulkan dulu
+## Gather first
 
-naskah, bahasa, usia dan watak suara, tempo. Tanpa bahan itu hasil generate hanya tebakan yang terlihat rapi.
+Script, language, voice age and character, tempo. Without that material, generated output is only a tidy-looking guess.
 
-## Langkah
+## Steps
 
-1. Tulis hasil akhir dalam satu kalimat yang bisa diuji.
-2. Buat versi paling sederhana dulu: tanda baca untuk napas, satu narator, tempo stabil, dengarkan penuh, labeli suara AI bila diterbitkan.
-3. Periksa hasil terhadap checklist di bawah, bukan terhadap rasa.
-4. Ubah satu hal per putaran supaya sebab perbaikan jelas.
-5. Simpan bahan, prompt, dan hasil akhir bersama supaya bisa diulang.
+1. Write the end result in one testable sentence.
+2. Build the simplest version first: punctuation for breath, one narrator, a steady tempo, listen to the whole thing, label the AI voice when published.
+3. Check the result against the checklist below, not against a feeling.
+4. Change one thing per round so the cause of each fix stays clear.
+5. Keep the material, the prompt, and the final result together so the work can be repeated.
 
-## Contoh
+## Example
 
-Brief: "naskah, bahasa, usia dan watak suara, tempo".
-Hasil yang diterima: memenuhi kalimat hasil akhir, lulus checklist, dan batasnya disebut apa adanya.
-Hasil yang ditolak: terlihat bagus tetapi gagal satu butir checklist.
+Brief: "script, language, voice age and character, tempo".
+Accepted result: meets the end-result sentence, passes the checklist, and states its limits as they are.
+Rejected result: looks good but fails one checklist item.
 
-## Checklist anti AI-slop
+## Anti AI-slop checklist
 
-- [ ] Satu ide utama, bukan lima ide bertumpuk.
-- [ ] Detail konkret yang bisa diverifikasi, bukan hiasan generik.
-- [ ] Tidak meniru karya, merek, atau orang yang masih dilindungi tanpa izin.
-- [ ] Keadaan gagal dan batas disebut jujur.
-- [ ] Diuji di tempat tersulitnya, bukan hanya tampilan terbaik.
+- [ ] One main idea, not five ideas stacked.
+- [ ] Concrete detail that can be verified, not generic decoration.
+- [ ] Does not imitate a protected work, brand, or person without permission.
+- [ ] Failure states and limits are stated honestly.
+- [ ] Tested in its hardest place, beyond its best-looking view.

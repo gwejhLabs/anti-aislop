@@ -1,30 +1,45 @@
-# Gaya kata
+# Voice
 
-Suara tulisan datang dari pilihan yang konsisten, bukan dari kata sifat tentang suara itu sendiri. "Ramah dan profesional" tidak mengatur apa pun. Aturan di bawah ini mengatur.
+A written voice comes from consistent choices, not from adjectives about
+the voice itself. "Friendly and professional" regulates nothing.
+The rules below regulate.
 
-## Empat suara yang dipakai di gwejhLabs
+## Four voices used at gwejhLabs
 
-Profil lengkapnya ada di folder `styles/`. Ringkasnya:
+The full profiles live in the `styles/` folder:
+[`styles/technical.md`](../styles/technical.md),
+[`styles/casual.md`](../styles/casual.md),
+[`styles/release.md`](../styles/release.md), and
+[`styles/web.md`](../styles/web.md). In short:
 
-- Teknis: kalimat pendek, istilah persis, angka dengan satuan. Untuk panduan dan referensi.
-- Santai: sapaan langsung, singkatan wajar, contoh dari keseharian. Untuk halaman belajar dan pengumuman komunitas.
-- Rilis: fakta berubah apa, akibatnya apa, yang harus dilakukan pembaca apa. Tanpa perayaan.
-- Web: satu gagasan per bagian, tombol menyebut hasil, bukti sebelum klaim.
+- Technical: short sentences, exact terms, numbers with units.
+  For guides and references.
+- Casual: direct address, reasonable abbreviations, everyday examples.
+  For learning pages and community announcements.
+- Release: what changed, what it causes, what the reader must do.
+  No celebration.
+- Web: one idea per section, buttons name the result, evidence before claims.
 
-## Kebiasaan yang membuat tulisan terasa manusia
+## Habits that make writing feel human
 
-- Panjang kalimat bervariasi. Tiga kalimat sama panjang berurutan terasa seperti cetakan.
-- Kata kerja konkret menggantikan kata benda abstrak: "memeriksa" bukan "melakukan pemeriksaan".
-- Contoh menyebut nama, tempat, atau angka yang spesifik. Spesifisitas adalah tanda penulis benar-benar tahu.
-- Batasan dan kegagalan disebut. Tulisan yang hanya berisi keberhasilan terdengar seperti brosur.
-- Istilah asing diterjemahkan sekali lalu dipakai konsisten, bukan diganti-ganti demi variasi.
+- Sentence length varies. Three same-length sentences in a row feel printed.
+- Concrete verbs replace abstract nouns: "checks", not "performs a check".
+- Examples name a specific person, place, or number. Specificity is the
+  sign the writer actually knows.
+- Limits and failures are stated. Writing that only lists successes
+  sounds like a brochure.
+- A foreign term is translated once, then used consistently, not swapped
+  around for variety.
 
-## Kebiasaan yang menandai slop
+## Habits that mark slop
 
-- Pembuka "Di era digital yang serba cepat ini" dan kerabatnya.
-- "Penting untuk dicatat bahwa" sebelum hal yang tidak penting.
-- Kesimpulan yang mengulang pembuka dengan kata lain.
-- Daftar tiga hal yang sebenarnya satu hal.
-- Tanda pisah panjang di setiap kalimat, menggantikan titik yang seharusnya ada.
+- An opener about "in today's fast-paced digital era" and its relatives.
+  (Indonesian example: "Di era digital yang serba cepat ini".)
+- `It is important to note that` before something unimportant.
+  (Indonesian example: "Penting untuk dicatat bahwa".)
+- A conclusion that repeats the opening in other words.
+- A list of three things that are really one thing.
+- A long dash in every sentence, replacing the full stop that belongs there.
 
-Pemeriksa di `tools/check.py` menandai pola yang bisa dideteksi mesin. Sisanya keputusan penulis.
+The checker in `tools/check.py` flags the patterns a machine can detect.
+The rest is the writer's decision.

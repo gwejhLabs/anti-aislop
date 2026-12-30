@@ -1,10 +1,10 @@
-# Suara web
+# Web voice
 
-Untuk halaman utama dan halaman belajar.
+For home pages and learning pages.
 
-- Judul adalah kalimat kerja, bukan slogan.
-- Satu gagasan per bagian; bukti ditaruh sebelum klaim.
-- Tombol menyebut hasil klik.
-- Kartu fitur berisi benda dan angka, bukan tiga kata sifat.
+- The heading is a working sentence, not a slogan.
+- One idea per section; evidence is placed before the claim.
+- Buttons name the result of the click.
+- Feature cards hold nouns and numbers, not three adjectives.
 
-Contoh judul: "Satu executable 60 KB. Tanpa runtime, tanpa instalasi tambahan."
+Example heading: "One 60 KB executable. No runtime, no extra installation."

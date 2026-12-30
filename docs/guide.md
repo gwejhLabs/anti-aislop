@@ -1,38 +1,56 @@
-# Panduan anti AI-slop
+# Anti AI-slop guide
 
-AI-slop bukan soal teks dibuat mesin atau manusia. Slop adalah teks yang terdengar selesai padahal belum mengatakan apa-apa: klaim besar tanpa bukti, kata sifat bertumpuk, dan struktur yang sama untuk semua topik.
+AI slop is not about whether a machine or a human wrote the text. Slop is
+text that sounds finished while saying nothing yet: large claims without
+evidence, stacked adjectives, and the same structure for every topic.
 
-## Markdown dan README
+## Markdown and README
 
-Baris pertama menjawab tiga hal: ini apa, untuk siapa, dan apa yang bisa dilakukan pembaca sesudahnya. Contoh perintah yang bisa disalin lebih berharga daripada daftar fitur.
+The first line answers three things: what this is, who it is for, and what
+the reader can do next. A copyable example command is worth more than a
+feature list.
 
-Tulis batasan di dekat klaimnya. Jika sebuah fitur hanya jalan di Linux, katakan di paragraf yang sama, bukan di catatan kaki tiga halaman kemudian.
+Write limits next to the claim. If a feature only runs on Linux, say so in
+the same paragraph, not in a footnote three pages later.
 
-Angka butuh pembanding. "Build 263 ms" belum berarti apa-apa sampai pembaca tahu mesinnya, beban kerjanya, dan angka sebelumnya.
+Numbers need a comparison. "Build 263 ms" means nothing until the reader
+knows the machine, the workload, and the previous number.
 
-## Halaman web
+## Web pages
 
-Judul halaman menyebut hasil, bukan suasana. "Kompilasi program besar dalam 263 ms" mengalahkan "Rasakan masa depan pemrograman".
+A page heading names the result, not a mood. "Compiles a large program in
+263 ms" beats a slogan about feeling the future of programming.
+(Indonesian example: "Rasakan masa depan pemrograman".)
 
-Satu halaman satu tugas utama. Tombol menyebut hasil tindakannya: "Unduh versi 1.3.1", bukan "Mulai perjalanan Anda".
+One page, one main task. Buttons name the result of the action:
+"Download version 1.3.1", not "Start your journey".
+(Indonesian example: "Mulai perjalanan Anda".)
 
-Desain juga bisa slop. Gradasi ungu, kartu kaca, dan ikon emoji di semua judul adalah bawaan yang dipilih tanpa alasan. Pilih satu aksen, satu keluarga huruf, dan biarkan isi yang menonjol.
+Design can be slop too. Purple gradients, glass cards, and emoji icons on
+every heading are defaults chosen without a reason. Pick one accent and one
+type family, and let the content stand out.
 
-## Deskripsi dan rilis
+## Descriptions and releases
 
-Deskripsi repo cukup satu kalimat yang bisa dibedakan dari proyek tetangga. Catatan rilis menyebut perubahan yang dirasakan pengguna, bukan daftar commit.
+A repository description needs one sentence that separates it from its
+neighbours. Release notes name the change the user feels, not the commit list.
 
-## Komentar kode
+## Code comments
 
-Komentar menjelaskan alasan, bukan mengulang baris berikutnya. `// naikkan penghitung` tidak perlu. `// penghitung harus naik sebelum callback, callback membaca nilai baru` berguna.
+A comment explains the reason; it does not repeat the next line.
+`// increment the counter` is not needed.
+`// the counter must rise before the callback, the callback reads the new value`
+is useful.
 
-## Prompt untuk AI
+## Prompts for AI
 
-Minta AI menyebut fakta yang dipakai dan menandai yang belum terverifikasi.
-Beri contoh gaya dari tulisan proyek sendiri.
-Sesudah draf jadi, jalankan pemeriksa, lalu baca keras-keras.
-Kalimat yang sulit diucapkan biasanya sulit dipahami.
+Ask the AI to name the facts it used and mark what is unverified.
+Give style examples from the project's own writing.
+When the draft is done, run the checker, then read it aloud.
+A sentence that is hard to say is usually hard to understand.
 
-## Evaluasi
+## Evaluation
 
-Ukur tiga hal: berapa klaim yang punya bukti, berapa istilah yang konsisten, dan berapa contoh yang benar-benar jalan. Skor gaya tanpa tiga hal itu hanya hiasan.
+Measure three things: how many claims have evidence, how many terms stay
+consistent, and how many examples actually run. A style score without those
+three is decoration.

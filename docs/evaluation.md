@@ -1,17 +1,28 @@
-# Evaluasi
+# Evaluation
 
-Pemeriksa yang tidak pernah diuji akan menandai yang salah dan melewatkan yang penting. Folder `eval/` berisi korpus kecil untuk mengukur itu.
+A checker that is never tested flags the wrong lines and misses the ones
+that matter. The `eval/` folder holds a small corpus for measuring that.
 
-## Cara mengukur
+## How to measure
 
-- Korpus slop: paragraf yang sengaja ditulis generik. Pemeriksa harus menandai mayoritas barisnya.
-- Korpus bersih: paragraf faktual dengan angka dan nama. Pemeriksa harus diam.
-- Korpus revisi: versi slop yang sudah diperbaiki tetapi kehilangan satu fakta. Ini menguji manusia, bukan mesin: fakta yang hilang saat memangkas adalah kegagalan revisi yang paling sering terjadi.
+The corpus texts are Indonesian examples, kept in Indonesian on purpose:
+they are test data for the Indonesian phrase lists, not documentation.
 
-Jalankan `python3 eval/run.py` untuk melihat hasil dua korpus pertama.
+- Slop corpus (`eval/slop.md`): a paragraph written deliberately generic.
+  The checker must flag most of its lines.
+- Clean corpus (`eval/clean.md`): a factual paragraph with numbers and
+  names. The checker must stay silent.
+- Revision corpus: a repaired version of the slop text that lost one fact.
+  This tests the human, not the machine: a fact lost while trimming is the
+  most common revision failure.
 
-## Aturan menilai temuan
+Run `python3 eval/run.py` to see the result for the first two corpora.
 
-Temuan pemeriksa menyebut kebiasaan yang teramati, bukan menebak siapa penulisnya. "Frasa generik: inovatif" adalah temuan yang bisa ditindaklanjuti. "Terdeteksi AI 87%" bukan.
+## Rules for judging findings
 
-Penilaian akhir tetap manusia: baca drafnya keras-keras, tandai kalimat yang tidak akan diucapkan siapa pun, dan periksa apakah setiap klaim masih punya buktinya sesudah revisi.
+A checker finding names an observed habit; it does not guess who wrote the
+text. "Stock phrase: inovatif" (Indonesian for "innovative") is a finding
+someone can act on. "AI detected, 87%" is not.
+
+The final judgement stays human: read the draft aloud, mark sentences nobody
+would say, and check that every claim still has its evidence after revision.

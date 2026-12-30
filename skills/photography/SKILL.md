@@ -3,26 +3,26 @@ name: photography
 description: Photography and visuals: light, distance, and the waited-for moment.
 ---
 
-# Fotografi dan visual
+# Photography and visuals
 
-Dipakai untuk foto produk dan konten.
+Use for product photos and content.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Cahaya dulu, komposisi kedua, edit terakhir.
-2. Satu subjek jelas, latar tidak berebut.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. Light first, composition second, editing last.
+2. One clear subject; the background does not compete.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk foto produk dan konten, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for product photos and content, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Subjek terbaca kecil, warna jujur, tidak over-edit.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- The subject reads small, colours are honest, nothing is over-edited.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.

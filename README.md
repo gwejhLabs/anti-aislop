@@ -20,9 +20,12 @@ The checker only flags. It does not rewrite your text and it does not hand out a
 - [Before and after examples](examples/before-after.md).
 - [README template](templates/README.md) and [web page template](templates/website.html).
 - Writing [web pages](docs/web.md), [descriptions](docs/description.md), [voice](docs/voice.md), and [evaluation](docs/evaluation.md).
-- Voice profiles in `styles/`: technical, casual, release, web.
-- Ready prompts in `prompts/` for writing and revising.
-- An evaluation corpus in `eval/`; run `python3 eval/run.py`.
+- Voice profiles in `styles/`: `technical.md`, `casual.md`, `release.md`, `web.md`.
+- Ready prompts in `prompts/`: `write.md`, `revise.md`, and `logo.md`.
+- An evaluation corpus in `eval/` (`slop.md`, `clean.md`); run `python3 eval/run.py`.
+  The corpus texts are Indonesian examples, kept as test data for the
+  Indonesian phrase lists. The website carries the Indonesian companion
+  text behind its ID toggle; repository files are English first.
 - [AI skill library](skills/README.md): 59 skills, from logo and image generation
   to creative writing, storytelling, copywriting, translation,
   and README writing.

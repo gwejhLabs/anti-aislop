@@ -3,26 +3,26 @@ name: screenwriting
 description: Screenwriting: action a camera can see, dialogue that earns its place.
 ---
 
-# Skenario
+# Screenwriting
 
-Dipakai untuk film pendek, video, animasi.
+Use for short films, video, and animation.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Satu adegan satu perubahan.
-2. Tulis yang terlihat dan terdengar saja. Dialog terakhir.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. One scene, one change.
+2. Write only what can be seen and heard. Dialogue last.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk film pendek, video, animasi, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for short films, video, and animation, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Bisa difilmkan, durasi masuk akal, tokoh konsisten.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- It can be filmed, the duration is reasonable, characters stay consistent.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.

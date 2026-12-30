@@ -5,24 +5,24 @@ description: Brainstorming: many options first, judgement after, criteria writte
 
 # Brainstorming
 
-Dipakai untuk mencari ide yang tidak rata-rata.
+Use for finding ideas that are not average.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Tulis jawaban paling umum dulu, lalu larang jawaban itu.
-2. Paksa tiga arah berbeda: kebalikan, gabungan dua dunia, batasan ekstrem.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. Write the most common answer first, then forbid that answer.
+2. Force three different directions: the opposite, a merger of two worlds, an extreme limit.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk mencari ide yang tidak rata-rata, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for finding ideas that are not average, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Minimal tiga arah benar-benar berbeda, bukan variasi kata.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- At least three genuinely different directions, not variations in wording.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.

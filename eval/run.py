@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Ukur pemeriksa: korpus slop harus tertandai, korpus bersih harus diam."""
+"""Measure the checker: the slop corpus must be flagged, the clean corpus silent.
+
+Both corpus texts are Indonesian examples (test data for the Indonesian
+phrase lists), kept in Indonesian on purpose.
+"""
 import subprocess
 import sys
 from pathlib import Path
@@ -15,9 +19,9 @@ def run(name):
 
 
 code_slop, line_slop = run("slop.md")
-code_clean, line_clean = run("bersih.md")
-print("slop  :", line_slop)
-print("bersih:", line_clean)
+code_clean, line_clean = run("clean.md")
+print("slop :", line_slop)
+print("clean:", line_clean)
 ok = code_slop == 1 and code_clean == 0
-print("lulus" if ok else "GAGAL")
+print("pass" if ok else "FAIL")
 raise SystemExit(0 if ok else 1)

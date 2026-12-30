@@ -5,24 +5,24 @@ description: Editing: cut the portable sentence, keep the fact.
 
 # Editing
 
-Dipakai untuk revisi naskah dan dokumen.
+Use for revising manuscripts and documents.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Baca untuk struktur dulu, kalimat belakangan.
-2. Potong yang tidak mengubah arti. Satu ide per paragraf.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. Read for structure first, sentences later.
+2. Cut what does not change the meaning. One idea per paragraph.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk revisi naskah dan dokumen, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for revising manuscripts and documents, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Tidak ada pengulangan, transisi jelas, akhir menjawab awal.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- No repetition, transitions are clear, the end answers the beginning.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.

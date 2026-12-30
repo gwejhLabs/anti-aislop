@@ -1,28 +1,29 @@
-# Template deskripsi
+# Description template
 
-## Satu baris repo
+## One-line repository description
 
-[Nama] adalah [benda] yang [kerja utama], [batasan yang membedakan].
+[Name] is a [thing] that [main verb], [the limit that sets it apart].
 
-Contoh terisi: "anti-aislop adalah pemeriksa frasa generik untuk draf Markdown, menandai tanpa menulis ulang."
+Filled example: "anti-aislop is a stock-phrase checker for Markdown
+drafts; it flags and never rewrites."
 
-## Paragraf paket
+## Package paragraph
 
-[Masalah yang diselesaikan, satu kalimat.]
-[Cara pakai paling pendek, satu perintah.]
-[Syarat jalan dan platform.]
-[Batasan yang diketahui.]
+[The problem solved, one sentence.]
+[The shortest way to use it, one command.]
+[Requirements and platforms.]
+[Known limits.]
 
-## Catatan rilis
+## Release notes
 
-### Baru
-- [Kemampuan, akibatnya bagi pengguna.]
+### New
+- [Capability, and its consequence for the user.]
 
-### Berubah
-- [Perilaku lama menjadi perilaku baru, cara migrasi bila perlu.]
+### Changed
+- [Old behaviour becoming new behaviour, migration if needed.]
 
-### Diperbaiki
-- [Gejala yang dikenali pengguna, penyebab singkat.]
+### Fixed
+- [A symptom the user recognises, brief cause.]
 
-### Belum beres
-- [Batasan yang masih ada.]
+### Known unfinished
+- [Limits that remain.]

@@ -3,26 +3,26 @@ name: dialogue
 description: Dialogue where each line changes what the other person can do next.
 ---
 
-# Dialog
+# Dialogue
 
-Dipakai untuk percakapan tokoh dan naskah.
+Use for character conversation and scripts.
 
-## Bahan
-- Tujuan dan audiens yang jelas
-- Contoh hasil baik dan buruk sebagai pembanding
-- Batasan: waktu, format, hal yang dilarang
+## Gather first
+- A clear goal and audience
+- Good and bad examples of the result, for comparison
+- Limits: time, format, what is forbidden
 
-## Langkah
-1. Tiap tokoh ingin sesuatu dari lawan bicara.
-2. Subteks: yang dikatakan beda dari yang diinginkan. Potong basa-basi.
-3. Buat tiga varian yang benar-benar berbeda, pilih dengan kriteria, bukan selera sesaat.
-4. Periksa dengan tools/check.py dan checklist di bawah sebelum diterbitkan.
+## Steps
+1. Each character wants something from the other speaker.
+2. Subtext: what is said differs from what is wanted. Cut the small talk.
+3. Make three genuinely different variants; choose by criteria, not by momentary taste.
+4. Check with tools/check.py and the checklist below before publishing.
 
-## Contoh
-Masukan kabur: buat yang bagus dan menarik.
-Masukan kerja: untuk percakapan tokoh dan naskah, audiens jelas, satu hasil konkret, bukti atau benda spesifik, batas format disebut.
+## Example
+Vague input: make something good and interesting.
+Working input: for character conversation and scripts, a clear audience, one concrete result, specific evidence or objects, format limits stated.
 
 ## Checklist
-- Dialog menggerakkan konflik, suara tiap tokoh beda.
-- Tidak ada frasa generik dan klaim kosong.
-- Hasil bisa dijelaskan kenapa dipilih.
+- Dialogue moves the conflict, and each character sounds different.
+- No stock phrases and no empty claims.
+- The result can be explained: why it was chosen.
