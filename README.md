@@ -1,3 +1,5 @@
+<p><img src="docs/logo.svg" alt="anti-aislop logo" width="72" height="72"></p>
+
 # anti-aislop
 
 Good writing names things, numbers, and consequences. anti-aislop checks a draft before you publish it: generic phrases get flagged, claims without evidence get questioned, and sentences that go in circles get cut.

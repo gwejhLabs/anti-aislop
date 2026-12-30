@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="anti-aislop logo">
+  <rect width="64" height="64" fill="#FFFFFF"/>
+  <rect width="64" height="18" fill="#000000"/>
+  <rect x="8" y="27" width="36" height="8" fill="#FFE600"/>
+  <rect x="8" y="41" width="28" height="7" fill="#000000"/>
+  <rect x="8" y="53" width="40" height="7" fill="#000000"/>
+  <path d="M6 58L58 24" stroke="#D92323" stroke-width="7" stroke-linecap="square"/>
+</svg>
