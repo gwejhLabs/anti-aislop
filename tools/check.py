@@ -11,7 +11,7 @@ from pathlib import Path
 STOCK = [
     "inovatif", "mutakhir", "revolusioner", "terdepan", "solusi terbaik",
     "pengalaman yang mulus", "tanpa hambatan", "di era digital",
-    "masa depan", "perjalanan Anda", "delve", "tapestry", "meticulous",
+    "masa depan", "perjalanan anda", "delve", "tapestry", "meticulous",
     "cutting-edge", "game-changer", "seamless", "leverage", "utilize",
     "in today's fast-paced world", "unlock the power", "elevate your",
     "penting untuk dicatat", "perlu diingat bahwa", "pada dasarnya",
