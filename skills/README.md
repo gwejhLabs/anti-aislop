@@ -1,6 +1,6 @@
 # AI skill library
 
-60 skills for work where an AI draft tends to sound polished and say
+61 skills for work where an AI draft tends to sound polished and say
 nothing. Each skill is one folder with a SKILL.md: when to use it, what to
 gather first, the steps, a worked example, and a checklist.
 
@@ -12,6 +12,7 @@ The text is original to gwejhLabs. Sources studied are recorded in
 - [Logo and visual identity](logo/SKILL.md)
 - [Image generation](image/SKILL.md)
 - [Video generation](video/SKILL.md)
+- [Promo video for a dev tool](promo-video/SKILL.md)
 - [Voice generation](voice/SKILL.md)
 - [Music generation](music/SKILL.md)
 - [Building websites](web/SKILL.md)

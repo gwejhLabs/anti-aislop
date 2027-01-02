@@ -28,7 +28,7 @@ The checker only flags. It does not rewrite your text and it does not hand out a
   The corpus texts are English test data for the phrase lists. The
   website carries an Indonesian companion interface behind its ID
   toggle; repository files, examples, and test data are English.
-- [AI skill library](skills/README.md): 60 skills, from logo and image generation
+- [AI skill library](skills/README.md): 61 skills, from logo and image generation
   to creative writing, storytelling, copywriting, translation,
   and README writing.
 - [Logo skill](docs/logo.md) with a [simple R example](examples/logo-r.svg).
