@@ -16,6 +16,10 @@ anti-aislop checker on every text written for the video before rendering:
   second export for GitHub or YouTube, never the only version.
 - Keep text inside the middle band. The bottom quarter carries Facebook
   buttons and the description; the top carries search and profile chrome.
+- Safe area is a hard rule, not a guideline. Every word, badge, and card
+  sits fully inside the frame with margin on all sides. A version badge
+  that runs off the right edge is a failed render, however good the rest
+  looks. Size text to fit its box; never let a box outgrow the frame.
 - Target 60-90 seconds. Longer only when every beat earns its seconds.
 
 ## Retention rules
@@ -44,6 +48,35 @@ anti-aislop checker on every text written for the video before rendering:
 9. Music under the voice, ducked hard. Sound effects land on cuts and
    typing, not everywhere.
 
+## Motion quality
+
+Choppy, flat animation kills a promo faster than a weak script. These
+rules come from a real failed cut: 24 fps linear slides, no depth, and a
+badge clipped by the frame edge.
+
+- Render the final at 60 fps. Test scenes may run at lower resolution,
+  but the delivered file is 60 fps or the motion reads as a slideshow.
+- Ease everything. Entrances use ease-out cubic or a small spring
+  overshoot; exits ease in. Linear motion at constant speed looks
+  mechanical and cheap, and a hard stop looks like a glitch.
+- Build depth with parallax layers: a background grid or pattern moving
+  slowly, cards and terminal in the middle, captions and badges in
+  front. Layers moving at different speeds are what stops a frame from
+  reading flat.
+- Give cards and terminals a soft drop shadow and a faint accent glow.
+  Flat rectangles on a flat background have no weight; shadow and glow
+  are the cheapest depth there is.
+- Transitions combine slide, fade, and scale at once. A plain cut or a
+  plain fade between every scene reads as a slide deck.
+- Punch-in zoom, slight and eased, on the beat that matters. A card may
+  enter with a small tilt or skew and settle upright; keep it subtle.
+- Caption pops use the same spring as other entrances. One motion
+  language for the whole video.
+- Check smoothness before delivering: step through consecutive frames in
+  a moving segment, or measure frame-to-frame difference, and confirm
+  there are no frozen frames, jumps, or elements teleporting. Watch the
+  export at full speed on a phone-sized preview, not only stills.
+
 ## Code on screen
 
 - Show the smallest snippet that makes the point. Viewers cannot scroll
@@ -70,10 +103,12 @@ Checked January 2027; re-verify license and release before installing.
 | Pillow + ffmpeg | Python frames | already installed | Fallback only. Proven to render, but slides with zoom read as static. |
 
 Render cost warning: every browser-based tool screenshots each frame in
-headless Chrome. On a small machine, render 720x1280 at 24-30 fps first,
-check one scene end to end, then scale up. Never start a full 1080x1920
-render untested, and keep renders off machines running production
-services.
+headless Chrome. On a small machine, render one test scene at 720x1280
+first and check it end to end, then render the final at 1080x1920 and
+60 fps. If 60 fps at full resolution is too heavy, render 720x1280 at
+60 fps and upscale smoothly; frame rate matters more than pixels for how
+motion feels. Never start a full render untested, and keep renders off
+machines running production services.
 
 ## Script shape, 60-90 seconds
 
@@ -98,16 +133,28 @@ Write the voice script at speaking pace, about 150-170 words per minute in
 Indonesian. Read it aloud in your head; a line that needs a breath in the
 middle gets split.
 
+A flat voice sinks the video even when the animation works. Write for
+energy: short lines, a hook with stakes, emphasis words the voice can
+lean on, pauses before the payoff. Then audition 2-3 voices on the hook
+line alone before rendering anything, pick the most alive one, and keep
+the samples so the choice can be reviewed. Never commit a full render to
+an unheard voice.
+
 ## Build order
 
 1. One testable sentence for the video: who watches, what they remember,
    what they do next.
 2. Beat sheet with seconds, on-screen text, voice line, and visual per beat.
-3. Voice first (TTS), timed. Animation syncs to the voice, not the reverse.
+3. Voice first (TTS), timed, after auditioning 2-3 voices on the hook.
+   Animation syncs to the voice, not the reverse.
 4. One scene rendered and checked on a phone-sized preview, muted. If the
-   muted version does not make sense, captions or hook are wrong.
-5. Full render, then watch the export start to finish before delivering.
-   Check captions against voice, safe zones, loop seam, loudness.
+   muted version does not make sense, captions or hook are wrong. Check
+   that every text and badge sits fully inside the safe area.
+5. Full render at 60 fps, then watch the export start to finish before
+   delivering. Check captions against voice, safe zones, loop seam,
+   loudness, and frame-to-frame smoothness in moving segments. Extract
+   stills of the hook, the code beat, any badge, and the ending, and
+   confirm nothing is clipped at phone size.
 6. Deliver for review before posting. Publishing is a separate approval,
    and each platform post is approved on its own.
 
@@ -144,6 +191,12 @@ feels. Plan it on the beat sheet, next to the visual per beat.
 - [ ] Every claim shown with real code, real terminal, or real output.
 - [ ] No invented numbers, no "fastest" without a measured benchmark.
 - [ ] Captions match voice exactly, inside safe zones.
+- [ ] No text, badge, or card clipped by the frame edge; stills checked
+      at phone size.
+- [ ] Final render 60 fps, eased motion, parallax depth, shadow and
+      glow; no linear slides, no frozen or jumping frames.
+- [ ] Voice auditioned (2-3 samples on the hook) and script written for
+      energy, not read flat.
 - [ ] No static hold over 3 seconds; interrupts vary in rhythm.
 - [ ] Loop seam checked; call to action before it.
 - [ ] SFX on cuts and appearances, music ducked under voice, licences recorded.
